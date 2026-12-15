@@ -4,7 +4,12 @@
 party member's face icon) out of **your own copy** of KH2, saves it as one big PNG for you to paint on in any paint
 program, then cuts your drawing back into the game's textures and builds an OpenKH mod.
 
-It reads your game, never changes it. No game files come with this program or live in this repo.
+It reads your game, never changes it. No game files come with this program or live in this repo (the screenshots
+below are just that: screenshots).
+
+![Station Mast-E-r: the first station's floor, original on the left and the same floor with a pink heart and stars drawn on it on the right](docs/window.png)
+
+![The picture list scrolled to the party faces: Sora's forms for Halloween Town, Space Paranoids, Timeless River and Pride Lands](docs/party-faces.png)
 
 ## You need
 - **Kingdom Hearts HD 1.5+2.5 ReMIX** on PC (Steam).
