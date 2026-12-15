@@ -1,0 +1,10 @@
+app/
+cache/
+projects/
+mods/
+release/
+settings.json
+*.log
+obj/
+bin/
+__pycache__/

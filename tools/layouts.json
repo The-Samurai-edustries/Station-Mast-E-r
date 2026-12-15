@@ -1,0 +1,1418 @@
+[
+ {
+  "id": "tt32-teal",
+  "map": "tt32",
+  "title": "First station, teal (tt32)",
+  "width": 3056,
+  "height": 3056,
+  "pieces": [
+   {
+    "tex": 6,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 7,
+    "x": 1016,
+    "y": 0,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 10,
+    "x": 2032,
+    "y": 0,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 3,
+    "x": 0,
+    "y": 1016,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 11,
+    "x": 1016,
+    "y": 1016,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 8,
+    "x": 2032,
+    "y": 1016,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 4,
+    "x": 0,
+    "y": 2032,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 5,
+    "x": 1016,
+    "y": 2032,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 9,
+    "x": 2032,
+    "y": 2032,
+    "w": 1024,
+    "h": 1024
+   }
+  ]
+ },
+ {
+  "id": "tt33-green",
+  "map": "tt33",
+  "title": "Green station (tt33)",
+  "width": 3056,
+  "height": 3056,
+  "pieces": [
+   {
+    "tex": 12,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 11,
+    "x": 1016,
+    "y": 0,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 9,
+    "x": 2032,
+    "y": 0,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 42,
+    "x": 0,
+    "y": 1016,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 45,
+    "x": 1016,
+    "y": 1016,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 7,
+    "x": 2032,
+    "y": 1016,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 43,
+    "x": 0,
+    "y": 2032,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 44,
+    "x": 1016,
+    "y": 2032,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 8,
+    "x": 2032,
+    "y": 2032,
+    "w": 1024,
+    "h": 1024
+   }
+  ]
+ },
+ {
+  "id": "tt33-red",
+  "map": "tt33",
+  "title": "Red station (tt33)",
+  "width": 4075,
+  "height": 4072,
+  "pieces": [
+   {
+    "tex": 21,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 20,
+    "x": 1016,
+    "y": 0,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 19,
+    "x": 2035,
+    "y": 0,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 17,
+    "x": 3051,
+    "y": 0,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 22,
+    "x": 0,
+    "y": 1016,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 25,
+    "x": 1016,
+    "y": 1016,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 26,
+    "x": 2035,
+    "y": 1016,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 18,
+    "x": 3050,
+    "y": 1016,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 23,
+    "x": 1,
+    "y": 2032,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 27,
+    "x": 1016,
+    "y": 2032,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 28,
+    "x": 2033,
+    "y": 2032,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 16,
+    "x": 3049,
+    "y": 2032,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 24,
+    "x": 1,
+    "y": 3048,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 10,
+    "x": 1017,
+    "y": 3048,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 13,
+    "x": 2033,
+    "y": 3048,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 14,
+    "x": 3049,
+    "y": 3048,
+    "w": 1024,
+    "h": 1024
+   }
+  ]
+ },
+ {
+  "id": "tt33-blue",
+  "map": "tt33",
+  "title": "Blue station (tt33)",
+  "width": 3056,
+  "height": 3056,
+  "pieces": [
+   {
+    "tex": 35,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 36,
+    "x": 1016,
+    "y": 0,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 38,
+    "x": 2032,
+    "y": 0,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 32,
+    "x": 0,
+    "y": 1016,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 40,
+    "x": 1016,
+    "y": 1016,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 39,
+    "x": 2032,
+    "y": 1016,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 33,
+    "x": 0,
+    "y": 2032,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 34,
+    "x": 1016,
+    "y": 2032,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 37,
+    "x": 2032,
+    "y": 2032,
+    "w": 1024,
+    "h": 1024
+   }
+  ]
+ },
+ {
+  "id": "tt34-teal",
+  "map": "tt34",
+  "title": "Teal station, big (tt34)",
+  "width": 4075,
+  "height": 4072,
+  "pieces": [
+   {
+    "tex": 4,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 3,
+    "x": 1016,
+    "y": 0,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 10,
+    "x": 2035,
+    "y": 0,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 17,
+    "x": 3051,
+    "y": 0,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 11,
+    "x": 0,
+    "y": 1016,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 5,
+    "x": 1016,
+    "y": 1016,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 6,
+    "x": 2035,
+    "y": 1016,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 16,
+    "x": 3050,
+    "y": 1016,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 14,
+    "x": 1,
+    "y": 2032,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 7,
+    "x": 1016,
+    "y": 2032,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 9,
+    "x": 2033,
+    "y": 2032,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 12,
+    "x": 3049,
+    "y": 2032,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 15,
+    "x": 1,
+    "y": 3048,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 8,
+    "x": 1017,
+    "y": 3048,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 18,
+    "x": 2033,
+    "y": 3048,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 13,
+    "x": 3049,
+    "y": 3048,
+    "w": 1024,
+    "h": 1024
+   }
+  ]
+ },
+ {
+  "id": "eh21-teal",
+  "map": "eh21",
+  "title": "The World That Never Was (eh21)",
+  "width": 4075,
+  "height": 4072,
+  "pieces": [
+   {
+    "tex": 4,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 3,
+    "x": 1016,
+    "y": 0,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 10,
+    "x": 2035,
+    "y": 0,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 17,
+    "x": 3051,
+    "y": 0,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 11,
+    "x": 0,
+    "y": 1016,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 5,
+    "x": 1016,
+    "y": 1016,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 6,
+    "x": 2035,
+    "y": 1016,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 16,
+    "x": 3050,
+    "y": 1016,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 14,
+    "x": 1,
+    "y": 2032,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 7,
+    "x": 1016,
+    "y": 2032,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 9,
+    "x": 2033,
+    "y": 2032,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 12,
+    "x": 3049,
+    "y": 2032,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 15,
+    "x": 1,
+    "y": 3048,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 8,
+    "x": 1017,
+    "y": 3048,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 18,
+    "x": 2033,
+    "y": 3048,
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "tex": 13,
+    "x": 3049,
+    "y": 3048,
+    "w": 1024,
+    "h": 1024
+   }
+  ]
+ },
+ {
+  "id": "tt32-window1",
+  "map": "tt32",
+  "title": "Window strip (tt32)",
+  "width": 1024,
+  "height": 512,
+  "pieces": [
+   {
+    "tex": 1,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 512
+   }
+  ]
+ },
+ {
+  "id": "tt32-window2",
+  "map": "tt32",
+  "title": "Window arch (tt32)",
+  "width": 1024,
+  "height": 1024,
+  "pieces": [
+   {
+    "tex": 2,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 1024
+   }
+  ]
+ },
+ {
+  "id": "tt34-window1",
+  "map": "tt34",
+  "title": "Window strip (tt34)",
+  "width": 1024,
+  "height": 512,
+  "pieces": [
+   {
+    "tex": 1,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 512
+   }
+  ]
+ },
+ {
+  "id": "tt34-window2",
+  "map": "tt34",
+  "title": "Window arch (tt34)",
+  "width": 1024,
+  "height": 1024,
+  "pieces": [
+   {
+    "tex": 2,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 1024
+   }
+  ]
+ },
+ {
+  "id": "eh21-window1",
+  "map": "eh21",
+  "title": "Window strip (eh21)",
+  "width": 1024,
+  "height": 512,
+  "pieces": [
+   {
+    "tex": 1,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 512
+   }
+  ]
+ },
+ {
+  "id": "eh21-window2",
+  "map": "eh21",
+  "title": "Window arch (eh21)",
+  "width": 1024,
+  "height": 1024,
+  "pieces": [
+   {
+    "tex": 2,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 1024
+   }
+  ]
+ },
+ {
+  "id": "tt33-window1",
+  "map": "tt33",
+  "title": "Green window strip (tt33)",
+  "width": 1024,
+  "height": 512,
+  "pieces": [
+   {
+    "tex": 1,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 512
+   }
+  ]
+ },
+ {
+  "id": "tt33-window2",
+  "map": "tt33",
+  "title": "Red window strip (tt33)",
+  "width": 1024,
+  "height": 512,
+  "pieces": [
+   {
+    "tex": 2,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 512
+   }
+  ]
+ },
+ {
+  "id": "tt33-window15",
+  "map": "tt33",
+  "title": "Blue window strip (tt33)",
+  "width": 1024,
+  "height": 512,
+  "pieces": [
+   {
+    "tex": 15,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 512
+   }
+  ]
+ },
+ {
+  "id": "tt33-window41",
+  "map": "tt33",
+  "title": "Green window arch (tt33)",
+  "width": 1024,
+  "height": 1024,
+  "pieces": [
+   {
+    "tex": 41,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 1024
+   }
+  ]
+ },
+ {
+  "id": "tt33-window4",
+  "map": "tt33",
+  "title": "Red window arch (tt33)",
+  "width": 1024,
+  "height": 1024,
+  "pieces": [
+   {
+    "tex": 4,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 1024
+   }
+  ]
+ },
+ {
+  "id": "tt33-window3",
+  "map": "tt33",
+  "title": "Blue window arch (tt33)",
+  "width": 1024,
+  "height": 1024,
+  "pieces": [
+   {
+    "tex": 3,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 1024
+   }
+  ]
+ },
+ {
+  "id": "tt33-window5",
+  "map": "tt33",
+  "title": "Glass path (tt33)",
+  "width": 1024,
+  "height": 1024,
+  "pieces": [
+   {
+    "tex": 5,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 1024
+   }
+  ]
+ },
+ {
+  "id": "hud-p_ex100",
+  "kind": "face",
+  "asset": "obj/P_EX100.a.us",
+  "title": "HUD faces: Sora (P_EX100)",
+  "width": 1024,
+  "height": 512,
+  "pieces": [
+   {
+    "tex": 8,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 512
+   }
+  ]
+ },
+ {
+  "id": "hud-p_eh000",
+  "kind": "face",
+  "asset": "obj/P_EH000.a.us",
+  "title": "HUD face: Riku (P_EH000)",
+  "width": 192,
+  "height": 192,
+  "pieces": [
+   {
+    "tex": 6,
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 192
+   }
+  ]
+ },
+ {
+  "id": "hud-p_eh000_last",
+  "kind": "face",
+  "asset": "obj/P_EH000_LAST.a.us",
+  "title": "HUD face: Riku, final fight (P_EH000_LAST)",
+  "width": 192,
+  "height": 192,
+  "pieces": [
+   {
+    "tex": 6,
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 192
+   }
+  ]
+ },
+ {
+  "id": "face-p_ex100",
+  "kind": "face",
+  "asset": "menu/shopface/p_ex100.bin",
+  "title": "Sora (p_ex100)",
+  "width": 384,
+  "height": 384,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  ]
+ },
+ {
+  "id": "face-p_ex100_10",
+  "kind": "face",
+  "asset": "menu/shopface/p_ex100_10.bin",
+  "title": "Sora, Halloween Town (p_ex100_10)",
+  "width": 192,
+  "height": 192,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 192
+   }
+  ]
+ },
+ {
+  "id": "face-p_ex100_20",
+  "kind": "face",
+  "asset": "menu/shopface/p_ex100_20.bin",
+  "title": "Sora, Space Paranoids (p_ex100_20)",
+  "width": 384,
+  "height": 384,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  ]
+ },
+ {
+  "id": "face-p_ex100_30",
+  "kind": "face",
+  "asset": "menu/shopface/p_ex100_30.bin",
+  "title": "Sora, Timeless River (p_ex100_30)",
+  "width": 384,
+  "height": 384,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  ]
+ },
+ {
+  "id": "face-p_lk100",
+  "kind": "face",
+  "asset": "menu/shopface/p_lk100.bin",
+  "title": "Sora, Pride Lands (p_lk100)",
+  "width": 384,
+  "height": 384,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  ]
+ },
+ {
+  "id": "face-p_xm100",
+  "kind": "face",
+  "asset": "menu/shopface/p_xm100.bin",
+  "title": "Sora, Christmas Town (p_xm100)",
+  "width": 384,
+  "height": 384,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  ]
+ },
+ {
+  "id": "face-p_ex120",
+  "kind": "face",
+  "asset": "menu/shopface/p_ex120.bin",
+  "title": "Sora (second copy) (p_ex120)",
+  "width": 384,
+  "height": 384,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  ]
+ },
+ {
+  "id": "face-p_ex110",
+  "kind": "face",
+  "asset": "menu/shopface/p_ex110.bin",
+  "title": "Roxas (p_ex110)",
+  "width": 384,
+  "height": 384,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  ]
+ },
+ {
+  "id": "face-p_ex020",
+  "kind": "face",
+  "asset": "menu/shopface/p_ex020.bin",
+  "title": "Donald (p_ex020)",
+  "width": 384,
+  "height": 384,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  ]
+ },
+ {
+  "id": "face-p_ex020_10",
+  "kind": "face",
+  "asset": "menu/shopface/p_ex020_10.bin",
+  "title": "Donald, Halloween Town (p_ex020_10)",
+  "width": 192,
+  "height": 192,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 192
+   }
+  ]
+ },
+ {
+  "id": "face-p_ex020_20",
+  "kind": "face",
+  "asset": "menu/shopface/p_ex020_20.bin",
+  "title": "Donald, Space Paranoids (p_ex020_20)",
+  "width": 384,
+  "height": 384,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  ]
+ },
+ {
+  "id": "face-p_lk020",
+  "kind": "face",
+  "asset": "menu/shopface/p_lk020.bin",
+  "title": "Donald, Pride Lands (p_lk020)",
+  "width": 384,
+  "height": 384,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  ]
+ },
+ {
+  "id": "face-p_lm020",
+  "kind": "face",
+  "asset": "menu/shopface/p_lm020.bin",
+  "title": "Donald, Atlantica (p_lm020)",
+  "width": 192,
+  "height": 192,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 192
+   }
+  ]
+ },
+ {
+  "id": "face-p_wi020",
+  "kind": "face",
+  "asset": "menu/shopface/p_wi020.bin",
+  "title": "Donald, Timeless River (p_wi020)",
+  "width": 384,
+  "height": 384,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  ]
+ },
+ {
+  "id": "face-p_xm020",
+  "kind": "face",
+  "asset": "menu/shopface/p_xm020.bin",
+  "title": "Donald, Christmas Town (p_xm020)",
+  "width": 384,
+  "height": 384,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  ]
+ },
+ {
+  "id": "face-p_ex030",
+  "kind": "face",
+  "asset": "menu/shopface/p_ex030.bin",
+  "title": "Goofy (p_ex030)",
+  "width": 384,
+  "height": 384,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  ]
+ },
+ {
+  "id": "face-p_ex030_10",
+  "kind": "face",
+  "asset": "menu/shopface/p_ex030_10.bin",
+  "title": "Goofy, Halloween Town (p_ex030_10)",
+  "width": 192,
+  "height": 192,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 192
+   }
+  ]
+ },
+ {
+  "id": "face-p_ex030_20",
+  "kind": "face",
+  "asset": "menu/shopface/p_ex030_20.bin",
+  "title": "Goofy, Space Paranoids (p_ex030_20)",
+  "width": 384,
+  "height": 384,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  ]
+ },
+ {
+  "id": "face-p_lk030",
+  "kind": "face",
+  "asset": "menu/shopface/p_lk030.bin",
+  "title": "Goofy, Pride Lands (p_lk030)",
+  "width": 384,
+  "height": 384,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  ]
+ },
+ {
+  "id": "face-p_lm030",
+  "kind": "face",
+  "asset": "menu/shopface/p_lm030.bin",
+  "title": "Goofy, Atlantica (p_lm030)",
+  "width": 192,
+  "height": 192,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 192
+   }
+  ]
+ },
+ {
+  "id": "face-p_wi030",
+  "kind": "face",
+  "asset": "menu/shopface/p_wi030.bin",
+  "title": "Goofy, Timeless River (p_wi030)",
+  "width": 384,
+  "height": 384,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  ]
+ },
+ {
+  "id": "face-p_xm030",
+  "kind": "face",
+  "asset": "menu/shopface/p_xm030.bin",
+  "title": "Goofy, Christmas Town (p_xm030)",
+  "width": 384,
+  "height": 384,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  ]
+ },
+ {
+  "id": "face-p_al000",
+  "kind": "face",
+  "asset": "menu/shopface/p_al000.bin",
+  "title": "Aladdin (p_al000)",
+  "width": 384,
+  "height": 384,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  ]
+ },
+ {
+  "id": "face-p_bb000",
+  "kind": "face",
+  "asset": "menu/shopface/p_bb000.bin",
+  "title": "Beast (p_bb000)",
+  "width": 384,
+  "height": 384,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  ]
+ },
+ {
+  "id": "face-p_ca000",
+  "kind": "face",
+  "asset": "menu/shopface/p_ca000.bin",
+  "title": "Jack Sparrow (p_ca000)",
+  "width": 384,
+  "height": 384,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  ]
+ },
+ {
+  "id": "face-p_eh000",
+  "kind": "face",
+  "asset": "menu/shopface/p_eh000.bin",
+  "title": "Riku (p_eh000)",
+  "width": 384,
+  "height": 384,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  ]
+ },
+ {
+  "id": "face-p_he000",
+  "kind": "face",
+  "asset": "menu/shopface/p_he000.bin",
+  "title": "Auron (p_he000)",
+  "width": 384,
+  "height": 384,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  ]
+ },
+ {
+  "id": "face-p_lk000",
+  "kind": "face",
+  "asset": "menu/shopface/p_lk000.bin",
+  "title": "Simba (p_lk000)",
+  "width": 384,
+  "height": 384,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  ]
+ },
+ {
+  "id": "face-p_mu000",
+  "kind": "face",
+  "asset": "menu/shopface/p_mu000.bin",
+  "title": "Ping (p_mu000)",
+  "width": 384,
+  "height": 384,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  ]
+ },
+ {
+  "id": "face-p_mu010",
+  "kind": "face",
+  "asset": "menu/shopface/p_mu010.bin",
+  "title": "Mulan (p_mu010)",
+  "width": 384,
+  "height": 384,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  ]
+ },
+ {
+  "id": "face-p_nm000",
+  "kind": "face",
+  "asset": "menu/shopface/p_nm000.bin",
+  "title": "Jack Skellington (p_nm000)",
+  "width": 384,
+  "height": 384,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  ]
+ },
+ {
+  "id": "face-p_nm000_10",
+  "kind": "face",
+  "asset": "menu/shopface/p_nm000_10.bin",
+  "title": "Jack Skellington, Sandy Claws (p_nm000_10)",
+  "width": 384,
+  "height": 384,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  ]
+ },
+ {
+  "id": "face-p_tr000",
+  "kind": "face",
+  "asset": "menu/shopface/p_tr000.bin",
+  "title": "Tron (p_tr000)",
+  "width": 384,
+  "height": 384,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  ]
+ },
+ {
+  "id": "face-p_ex330",
+  "kind": "face",
+  "asset": "menu/shopface/p_ex330.bin",
+  "title": "Peter Pan (p_ex330)",
+  "width": 256,
+  "height": 256,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 256,
+    "h": 256
+   }
+  ]
+ }
+]

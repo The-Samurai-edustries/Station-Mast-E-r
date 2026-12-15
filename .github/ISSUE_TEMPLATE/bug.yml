@@ -1,0 +1,50 @@
+name: Report a problem
+description: Something broke, looks wrong, or won't start. The "Report a problem" link in the program fills most of this in for you.
+title: "[Station Mast-E-r] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Everything below is public, so please **check it doesn't show anything private**
+        (your name, e-mail, or folder names) before you press Submit. The program already blanked out your user folder.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+      placeholder: I pressed Build mod and...
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How do I make it happen again? (if you know)
+      placeholder: |
+        1. ...
+        2. ...
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Shown in the window title or the zip name.
+      placeholder: "Station Mast-E-r 1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: Windows 11 64-bit
+  - type: textarea
+    id: checker
+    attributes:
+      label: Install-E-r results
+      description: What Install-E-r found on your PC (filled in by the Report link).
+      render: text
+  - type: textarea
+    id: log
+    attributes:
+      label: Log or error message
+      description: Paste any error text. Screenshots can be dropped into "What happened?".
+      render: text
