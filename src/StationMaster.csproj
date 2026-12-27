@@ -9,7 +9,7 @@
     <AssemblyName>Station Mast-E-r</AssemblyName>
     <RootNamespace>StationMaster</RootNamespace>
     <Product>E-Dustries Station Mast-E-r</Product>
-    <Version>0.1.0</Version>
+    <Version>1.1.0</Version>
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
     <ApplicationIcon>..\assets\station-mast-e-r.ico</ApplicationIcon>
     <ApplicationHighDpiMode>SystemAware</ApplicationHighDpiMode>

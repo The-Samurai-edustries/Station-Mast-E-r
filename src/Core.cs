@@ -143,6 +143,16 @@ public class Station
     public string Asset { get; set; }
     public string AssetPath => string.IsNullOrEmpty(Asset) ? $"map/{Map}.map" : Asset;
     public bool IsFace => Kind == "face";
+    /// faces: heading in the list, whose face it is, where each face sits [x, y, w, h], "grey" / "dark" for black-and-white and shadow versions
+    public string Group { get; set; }
+    public string Who { get; set; }
+    public List<int[]> Slots { get; set; }
+    public string Tone { get; set; }
+    /// other game files with exactly this picture: the mod gets a copy for each
+    public List<Copy> Also { get; set; }
+    public class Copy { public string Asset { get; set; } public int Tex { get; set; } }
+    /// The picture has a see-through background, and a drawing may bring its own outline.
+    public bool IsCutOut => Slots is { Count: > 0 };
     public bool IsFloor => Pieces.Count > 1;
 
     public static readonly List<Station> All = LoadAll();
@@ -152,7 +162,8 @@ public class Station
         return JsonSerializer.Deserialize<List<Station>>(s, App.Json);
     }
     public string OriginalPath(Piece p) => Path.Combine(App.Root, "cache", "remastered", AssetPath.Replace('/', Path.DirectorySeparatorChar), $"-{p.Tex}.dds");
-    public static int AssetCount => All.Select(l => l.AssetPath).Distinct().Count();
+    public static readonly List<string> Assets = All.SelectMany(l => (l.Also ?? new()).Select(c => c.Asset).Prepend(l.AssetPath)).Distinct().ToList();
+    public static int AssetCount => Assets.Count;
     public bool Available => Pieces.All(p => File.Exists(OriginalPath(p)));
     public string ThumbPath => Path.Combine(App.Root, "cache", "thumbs", Id + ".png");
 }
@@ -164,7 +175,7 @@ public static class Extractor
     {
         if (!Settings.IsGame(s.GamePath)) throw new Exception("I can't find Kingdom Hearts HD 1.5+2.5. Press Settings and pick its folder.");
         if (!Settings.IsOpenKh(s.OpenKhPath)) throw new Exception(Builder.NoOpenKh);
-        var wanted = new HashSet<string>(Station.All.Select(l => l.AssetPath).Distinct()
+        var wanted = new HashSet<string>(Station.Assets
             .Select(m => Convert.ToHexString(MD5.HashData(Encoding.ASCII.GetBytes(m)))));
         var cache = Path.Combine(App.Root, "cache");
         Directory.CreateDirectory(cache);
@@ -212,7 +223,8 @@ public static class Extractor
         {
             log("Putting together: " + l.Title);
             Directory.CreateDirectory(Path.GetDirectoryName(l.ThumbPath));
-            using var t = Stitcher.Render(l).Thumb(128);
+            var big = Stitcher.Render(l); if (l.Slots is { Count: 3 }) big = big.Part(l.Slots[0]);      // Sora's three: show the first one, big
+            using var t = big.Thumb(128);
             t.Save(l.ThumbPath, ImageFormat.Png);
         }
     }
@@ -225,6 +237,8 @@ public class Project
     /// layout id -> the file the person dropped in (so it can be picked up again after they save it)
     public Dictionary<string, string> Sources { get; set; } = new();
     public Dictionary<string, DateTime> Stamps { get; set; } = new();
+    /// faces whose drawing is a layer on top of the original (not a new face with its own outline)
+    public HashSet<string> OnTop { get; set; } = new();
 
     public static string Dir(string name) => Path.Combine(App.Root, "projects", name);
     public string DrawingPath(string id) => Path.Combine(Dir(Name), id + ".png");
@@ -233,7 +247,17 @@ public class Project
     public static Project Load(string name)
     {
         var f = Path.Combine(Dir(name), "project.json");
-        try { if (File.Exists(f)) { var p = JsonSerializer.Deserialize<Project>(File.ReadAllText(f)); p.Name = name; return p; } } catch { }
+        try
+        {
+            if (File.Exists(f))
+            {
+                var p = JsonSerializer.Deserialize<Project>(File.ReadAllText(f)); p.Name = name;
+                // v1.0 had Riku's final fight as a picture of its own; now Riku's covers it
+                if (p.Has("hud-p_eh000_last") && !p.Has("hud-p_eh000")) { File.Copy(p.DrawingPath("hud-p_eh000_last"), p.DrawingPath("hud-p_eh000"), true); p.Sources["hud-p_eh000"] = p.DrawingPath("hud-p_eh000"); }
+                return p;
+            }
+        }
+        catch { }
         return new Project { Name = name };
     }
     public void Save()
@@ -249,7 +273,7 @@ public class Project
     public (Pic pic, CutResult cut) Import(Station l, Pic original, string file, Action<string> log)
     {
         var stamp = File.GetLastWriteTimeUtc(file);
-        var pic = Stitcher.Prepare(l, original, Pic.Load(file), log);
+        var pic = Stitcher.Prepare(l, original, Pic.Load(file), log, OnTop.Contains(l.Id));
         var cut = Stitcher.Cut(l, original, pic);
         if (cut.Files.Count == 0) throw new Exception("That picture looks exactly like the original: nothing has been drawn on it yet.");
         Directory.CreateDirectory(Dir(Name));
@@ -260,7 +284,7 @@ public class Project
     }
     public void Clear(string id)
     {
-        Sources.Remove(id); Stamps.Remove(id);
+        Sources.Remove(id); Stamps.Remove(id); OnTop.Remove(id);
         try { File.Delete(DrawingPath(id)); } catch { }
         Save();
     }
@@ -290,6 +314,11 @@ public static class Builder
                 var f = Path.Combine(tmp, rel.Replace('/', Path.DirectorySeparatorChar));
                 Directory.CreateDirectory(Path.GetDirectoryName(f));
                 File.WriteAllBytes(f, bytes); names.Add(rel);
+                foreach (var c in l.Also ?? new())
+                {
+                    rel = $"remastered/{c.Asset}/-{c.Tex}.dds"; f = Path.Combine(tmp, rel.Replace('/', Path.DirectorySeparatorChar));
+                    Directory.CreateDirectory(Path.GetDirectoryName(f)); File.WriteAllBytes(f, bytes); names.Add(rel);
+                }
             }
             titles.Add(l.Title);
             log($"{l.Title}: {cut.Files.Count} of {l.Pieces.Count} piece(s) changed");
@@ -297,7 +326,7 @@ public static class Builder
         if (names.Count == 0) { Directory.Delete(tmp, true); throw new Exception("Nothing drawn yet: drop a drawing in first."); }
         var sb = new StringBuilder();
         sb.Append($"title: \"{Esc(p.Name)}\"\noriginalAuthor: \"{Esc(s.Author)}\"\n");
-        sb.Append($"description: \"Custom stained glass and portraits, made with E-Dustries Station Mast-E-r. Changed: {Esc(string.Join(", ", titles))}\"\ngame: kh2\nassets:\n");
+        sb.Append($"description: \"Custom stained glass and portraits, made with E-Dustries Station Mast-E-r. Changed: {Esc(titles.Count > 12 ? string.Join(", ", titles.Take(12)) + $" and {titles.Count - 12} more" : string.Join(", ", titles))}\"\ngame: kh2\nassets:\n");
         foreach (var n in names) sb.Append($"- name: {n}\n  method: copy\n  source:\n  - name: {n}\n");
         File.WriteAllText(Path.Combine(tmp, "mod.yml"), sb.ToString());
         if (Directory.Exists(outDir)) Directory.Delete(outDir, true);

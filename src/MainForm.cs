@@ -20,7 +20,8 @@ public class MainForm : Form
     readonly TextBox logBox = new() { Multiline = true, ReadOnly = true, ScrollBars = ScrollBars.Vertical, Dock = DockStyle.Fill, BackColor = Color.White };
     readonly Label hint = new() { Dock = DockStyle.Top, Height = 24, ForeColor = Color.DimGray };
     readonly List<Control> busyLock = new();
-    readonly Button getBtn, saveBtn, putBtn, clearBtn, modBtn;
+    readonly Button getBtn, saveBtn, putBtn, clearBtn, modBtn, faceBtn;
+    readonly CheckBox faceAll = new() { AutoSize = true, MaximumSize = new Size(186, 0), Margin = new Padding(5, 0, 3, 6) };
     bool busy;
 
     [System.Runtime.InteropServices.DllImport("user32.dll")] static extern IntPtr SendMessage(IntPtr h, int msg, IntPtr w, IntPtr l);
@@ -28,7 +29,7 @@ public class MainForm : Form
 
     public MainForm()
     {
-        Text = "E-Dustries Station Mast-E-r: draw on KH2's stained glass";
+        Text = "E-Dustries Station Mast-E-r: draw on KH2's stained glass and faces";
         Font = new Font("Segoe UI", 9.5f);
         ClientSize = new Size(1180, 650);
         MinimumSize = new Size(960, 560);
@@ -47,17 +48,19 @@ public class MainForm : Form
         top.Controls.Add(getBtn);
         top.Controls.Add(Btn("Settings...", (_, _) => ShowSettings(), 90));
 
-        var side = new FlowLayoutPanel { Dock = DockStyle.Right, Width = 206, FlowDirection = FlowDirection.TopDown, Padding = new Padding(8), WrapContents = false };
+        var side = new FlowLayoutPanel { Dock = DockStyle.Right, Width = 206, FlowDirection = FlowDirection.TopDown, Padding = new Padding(8), WrapContents = false, AutoScroll = true };
         saveBtn = Btn("2. Save picture to draw on", (_, _) => SavePicture());
         putBtn = Btn("3. Put my drawing in...", (_, _) => ChooseDrawing());
         clearBtn = Btn("Back to original", (_, _) => ClearDrawing());
         modBtn = Btn("4. Send to OpenKH", (_, _) => SendToOpenKh());
+        faceBtn = Btn("Use any picture as the face...", (_, _) => ChooseFace());
         side.Controls.Add(saveBtn);
         side.Controls.Add(Note("Draw on it in any paint program. Don't crop it or change its size. Save as PNG."));
         side.Controls.Add(putBtn);
         side.Controls.Add(Note("Or drag the PNG onto this window. When you save it again, it updates here by itself."));
+        side.Controls.Add(faceBtn); side.Controls.Add(faceAll);
         side.Controls.Add(clearBtn);
-        side.Controls.Add(new Label { Height = 10, Width = 10 });
+        side.Controls.Add(new Label { Height = 6, Width = 10 });
         modBtn.Height = 40; modBtn.Font = new Font(Font, FontStyle.Bold);
         side.Controls.Add(modBtn);
         side.Controls.Add(Note("Makes the mod from all your drawings and opens OpenKH."));
@@ -83,6 +86,15 @@ public class MainForm : Form
         DragDrop += (_, e) => { var f = (string[])e.Data.GetData(DataFormats.FileDrop); if (f?.Length > 0) { Activate(); BeginInvoke(() => PutIn(f[0])); } };
         Activated += (_, _) => CheckForNewSave();
         Shown += (_, _) => Start();
+        var cli = Environment.GetCommandLineArgs(); string Arg(string n) => cli.SkipWhile(a => a != n).Skip(1).FirstOrDefault();
+        if (Arg("--mod") is { } mod) modBox.Text = mod;
+        if (Arg("--shot") is { } shot) Shown += async (_, _) =>      // --shot <png> [--mod name] [--pick id]: a picture of the window, then closes (for tests)
+        {
+            await Task.Delay(1500); while (busy) await Task.Delay(100);
+            if (Arg("--pick") is { } id) foreach (ListViewItem it in list.Items) if (((Station)it.Tag).Id == id) { it.Selected = true; it.EnsureVisible(); }
+            await Task.Delay(500); while (busy) await Task.Delay(100); await Task.Delay(300);
+            using var b = new Bitmap(Width, Height); DrawToBitmap(b, new Rectangle(0, 0, Width, Height)); b.Save(shot); Close();
+        };
     }
 
     static PictureBox Box() => new() { Dock = DockStyle.Fill, SizeMode = PictureBoxSizeMode.Zoom, BackColor = Night };
@@ -96,7 +108,7 @@ public class MainForm : Form
     void Log(string s)
     {
         if (InvokeRequired) { BeginInvoke(() => Log(s)); return; }
-        logBox.AppendText($"{DateTime.Now:HH:mm:ss}  {s}\r\n");
+        logBox.AppendText($"{DateTime.Now:h:mm:ss tt}  {s}\r\n");
     }
 
     async void Busy(string what, Action work, Action after = null)
@@ -142,8 +154,12 @@ public class MainForm : Form
     {
         list.BeginUpdate();
         list.Items.Clear(); list.Groups.Clear(); thumbs.Images.Clear();
-        var gf = new ListViewGroup("Floors"); var gw = new ListViewGroup("Windows"); var gp = new ListViewGroup("Party faces");
-        list.Groups.Add(gf); list.Groups.Add(gw); list.Groups.Add(gp);
+        var groups = new Dictionary<string, ListViewGroup>();
+        ListViewGroup Group(Station l)
+        {
+            var n = l.IsFace ? l.Group ?? "Faces" : l.IsFloor ? "Floors" : "Windows"; if (groups.TryGetValue(n, out var g)) return g;
+            list.Groups.Add(g = new ListViewGroup(n) { CollapsedState = n.StartsWith("HUD: Sora, ") ? ListViewGroupCollapsedState.Collapsed : ListViewGroupCollapsedState.Expanded }); return groups[n] = g;
+        }
         foreach (var l in Station.All.Where(l => l.Available))
         {
             using (var ms = new MemoryStream(File.ReadAllBytes(l.ThumbPath))) using (var im = Image.FromStream(ms))
@@ -157,7 +173,7 @@ public class MainForm : Form
                 }
                 thumbs.Images.Add(l.Id, sq);
             }
-            list.Items.Add(new ListViewItem(l.Title, l.Id, l.IsFace ? gp : l.IsFloor ? gf : gw) { Tag = l });
+            list.Items.Add(new ListViewItem(l.Title, l.Id, Group(l)) { Tag = l });
         }
         list.EndUpdate();
         MarkDrawn();
@@ -167,7 +183,11 @@ public class MainForm : Form
             hint.Text = "Start here: press \"1. Get the glass from my game\". It only reads your game. Nothing in it is changed.";
             Log("No glass yet: press button 1.");
         }
-        else list.Items[0].Selected = true;
+        else
+        {
+            list.Items[0].Selected = true; int missing = Station.All.Count(l => !l.Available);
+            if (missing > 0) Log($"This version has {missing} more pictures (HUD faces for everyone). Press button 1 once to get them. Your drawings stay.");
+        }
         RefreshButtons();
     }
 
@@ -185,6 +205,8 @@ public class MainForm : Form
     {
         if (busy) return;
         saveBtn.Enabled = putBtn.Enabled = cur != null;
+        faceBtn.Visible = cur is { IsCutOut: true }; int n = faceBtn.Visible ? AllOf(cur).Count : 0;
+        faceAll.Visible = n > 1; if (n > 1) faceAll.Text = $"on all {n} {cur.Who} faces";
         clearBtn.Enabled = cur != null && project != null && project.Has(cur.Id);
         modBtn.Enabled = project != null && Station.All.Any(l => project.Has(l.Id));
         getBtn.Text = Station.All.All(l => l.Available) ? "1. Get the glass again" : "1. Get the glass from my game";
@@ -255,16 +277,56 @@ public class MainForm : Form
     {
         if (cur == null) { Log("Pick a floor or window on the left first."); return; }
         // named after another picture? ask, so a green floor doesn't land on the blue one
-        var other = Station.All.FirstOrDefault(l => l != cur && Path.GetFileNameWithoutExtension(file).StartsWith(l.Id, StringComparison.OrdinalIgnoreCase));
-        if (other != null && !Path.GetFileNameWithoutExtension(file).StartsWith(cur.Id, StringComparison.OrdinalIgnoreCase)
+        var stem = Path.GetFileNameWithoutExtension(file);
+        bool Named(Station l) => stem.StartsWith(l.Id, StringComparison.OrdinalIgnoreCase) && !(stem.Length > l.Id.Length && (char.IsLetterOrDigit(stem[l.Id.Length]) || stem[l.Id.Length] == '_'));      // "hud-p_ex100_nm" isn't "hud-p_ex100"
+        var other = Station.All.FirstOrDefault(l => l != cur && Named(l));
+        if (cur.IsCutOut && other == null && !Named(cur) && SizeOf(file) is { } z && (z.Width != cur.Width || z.Height != cur.Height)) { PutFace(new[] { file }); return; }      // any other picture: make it a face
+        if (other != null && !Named(cur)
             && MessageBox.Show(this, $"This file's name says it's for \"{other.Title}\", but you picked \"{cur.Title}\".\n\nPut it on \"{cur.Title}\" anyway?", "Station Mast-E-r", MessageBoxButtons.YesNo, MessageBoxIcon.Question) != DialogResult.Yes) return;
         var l = cur; var o = curOriginal; var p = project;
         (Pic pic, CutResult cut) r = default;
+        if (l.IsCutOut && !(p.Sources.TryGetValue(l.Id, out var had) && had == file))      // the first time: a new face, or marks to lay on top?
+        {
+            p.OnTop.Remove(l.Id);
+            try
+            {
+                var d = Pic.Load(file);
+                if (d.SeeThrough && Stitcher.Covers(o, d) < 0.6)
+                    switch (MessageBox.Show(this, "Most of this drawing is see-through.\n\nYes: it's marks to draw over the original face.\nNo: it's a whole new face, and the old one goes away.", "Station Mast-E-r", MessageBoxButtons.YesNoCancel, MessageBoxIcon.Question))
+                    { case DialogResult.Yes: p.OnTop.Add(l.Id); break; case DialogResult.Cancel: return; }
+            }
+            catch (Exception) { }      // Import says what's wrong with it
+        }
         Busy("Reading " + Path.GetFileName(file), () => r = p.Import(l, o, file, Log), () =>
         {
             if (cur == l) ShowAfter(r.pic);
             MarkDrawn();
             Log($"{l.Title}: your drawing changes {100.0 * r.cut.ChangedPixels / (l.Width * (long)l.Height):0.0}% of the picture ({r.cut.Files.Count} of {l.Pieces.Count} piece(s)).");
+        });
+    }
+
+    static Size? SizeOf(string file) { try { using var fs = new FileStream(file, FileMode.Open, FileAccess.Read, FileShare.ReadWrite | FileShare.Delete); using var i = Image.FromStream(fs, false, false); return i.Size; } catch { return null; } }
+    static List<Station> AllOf(Station l) => Station.All.Where(x => x.IsCutOut && x.Who == l.Who && x.Available).ToList();
+
+    void ChooseFace()
+    {
+        if (cur is not { IsCutOut: true }) return;
+        using var d = new OpenFileDialog { Title = cur.Slots.Count == 3 ? "Pick one picture, or three: normal, hurt, low HP (in that order by name)" : "Pick a picture for: " + cur.Title, Filter = "Pictures|*.png;*.bmp;*.jpg;*.jpeg;*.tif;*.tiff|All files|*.*", Multiselect = cur.Slots.Count == 3 };
+        if (d.ShowDialog(this) == DialogResult.OK) PutFace(d.FileNames.OrderBy(f => f, StringComparer.OrdinalIgnoreCase).ToArray());
+    }
+
+    /// Any picture, fitted into the face's spot(s), on this one or on all of this character's.
+    void PutFace(string[] files)
+    {
+        var l = cur; var p = project; var to = faceAll.Visible && faceAll.Checked ? AllOf(l) : new List<Station> { l }; List<Station> done = null;
+        if (files.Length != 1 && files.Length != l.Slots.Count) { MessageBox.Show(this, $"Pick one picture{(l.Slots.Count == 3 ? ", or three: normal, hurt and low HP" : "")}.", "Station Mast-E-r", MessageBoxButtons.OK, MessageBoxIcon.Information); return; }
+        int drawn = to.Count(x => p.Has(x.Id));
+        if (to.Count > 1 && drawn > 0 && MessageBox.Show(this, $"{drawn} of {l.Who}'s faces already have a drawing in this mod. Replace them all?\n\nYour own picture files stay where they are.", "Station Mast-E-r", MessageBoxButtons.YesNo, MessageBoxIcon.Question) != DialogResult.Yes) return;
+        var folder = Path.Combine(PicturesDir, p.Name);
+        Busy($"Making {(to.Count == 1 ? "the face" : to.Count + " faces")} from {string.Join(", ", files.Select(Path.GetFileName))}", () => done = FaceMaker.Put(p, to, files, folder, Log), () =>
+        {
+            ShowAfter(null); MarkDrawn();
+            Log($"{(done.Count == 1 ? done[0].Title + " has" : $"All {done.Count} of {l.Who}'s faces have")} your picture now{(files.Length == 1 && l.Slots.Count == 3 ? " (hurt and low HP are made from it)" : "")}. To change one by hand, draw on its PNG in {folder}; it updates here when you save.");
         });
     }
 

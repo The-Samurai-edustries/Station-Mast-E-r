@@ -790,7 +790,9 @@
   "id": "hud-p_ex100",
   "kind": "face",
   "asset": "obj/P_EX100.a.us",
-  "title": "HUD faces: Sora (P_EX100)",
+  "title": "Sora",
+  "group": "HUD: Sora",
+  "who": "Sora",
   "width": 1024,
   "height": 512,
   "pieces": [
@@ -801,13 +803,1821 @@
     "w": 1024,
     "h": 512
    }
+  ],
+  "slots": [
+   [
+    13,
+    26,
+    262,
+    325
+   ],
+   [
+    293,
+    25,
+    262,
+    325
+   ],
+   [
+    581,
+    29,
+    262,
+    325
+   ]
+  ],
+  "also": [
+   {
+    "asset": "obj/P_EX100_AL_CARPET.a.us",
+    "tex": 8
+   }
+  ]
+ },
+ {
+  "id": "hud-p_ex100_btlf",
+  "kind": "face",
+  "asset": "obj/P_EX100_BTLF.a.us",
+  "title": "Sora, Valor Form",
+  "group": "HUD: Sora",
+  "who": "Sora",
+  "width": 1024,
+  "height": 512,
+  "pieces": [
+   {
+    "tex": 4,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 512
+   }
+  ],
+  "slots": [
+   [
+    13,
+    26,
+    262,
+    325
+   ],
+   [
+    293,
+    25,
+    262,
+    325
+   ],
+   [
+    581,
+    29,
+    262,
+    325
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_ex100_magf",
+  "kind": "face",
+  "asset": "obj/P_EX100_MAGF.a.us",
+  "title": "Sora, Wisdom Form",
+  "group": "HUD: Sora",
+  "who": "Sora",
+  "width": 1024,
+  "height": 512,
+  "pieces": [
+   {
+    "tex": 2,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 512
+   }
+  ],
+  "slots": [
+   [
+    13,
+    26,
+    262,
+    325
+   ],
+   [
+    293,
+    25,
+    262,
+    325
+   ],
+   [
+    581,
+    29,
+    262,
+    325
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_ex100_kh1f",
+  "kind": "face",
+  "asset": "obj/P_EX100_KH1F.a.us",
+  "title": "Sora, Limit Form",
+  "group": "HUD: Sora",
+  "who": "Sora",
+  "width": 1024,
+  "height": 512,
+  "pieces": [
+   {
+    "tex": 9,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 512
+   }
+  ],
+  "slots": [
+   [
+    21,
+    26,
+    246,
+    325
+   ],
+   [
+    293,
+    25,
+    262,
+    325
+   ],
+   [
+    581,
+    29,
+    262,
+    325
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_ex100_trif",
+  "kind": "face",
+  "asset": "obj/P_EX100_TRIF.a.us",
+  "title": "Sora, Master Form",
+  "group": "HUD: Sora",
+  "who": "Sora",
+  "width": 1024,
+  "height": 512,
+  "pieces": [
+   {
+    "tex": 5,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 512
+   }
+  ],
+  "slots": [
+   [
+    13,
+    26,
+    262,
+    325
+   ],
+   [
+    293,
+    25,
+    262,
+    325
+   ],
+   [
+    581,
+    29,
+    262,
+    325
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_ex100_ultf",
+  "kind": "face",
+  "asset": "obj/P_EX100_ULTF.a.us",
+  "title": "Sora, Final Form",
+  "group": "HUD: Sora",
+  "who": "Sora",
+  "width": 1024,
+  "height": 512,
+  "pieces": [
+   {
+    "tex": 10,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 512
+   }
+  ],
+  "slots": [
+   [
+    13,
+    26,
+    262,
+    325
+   ],
+   [
+    293,
+    25,
+    262,
+    325
+   ],
+   [
+    581,
+    29,
+    262,
+    325
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_ex100_htlf",
+  "kind": "face",
+  "asset": "obj/P_EX100_HTLF.a.us",
+  "title": "Sora, Anti Form",
+  "group": "HUD: Sora",
+  "who": "Sora",
+  "width": 1024,
+  "height": 512,
+  "pieces": [
+   {
+    "tex": 3,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 512
+   }
+  ],
+  "slots": [
+   [
+    13,
+    31,
+    262,
+    325
+   ],
+   [
+    293,
+    31,
+    262,
+    325
+   ],
+   [
+    581,
+    31,
+    262,
+    325
+   ]
+  ],
+  "tone": "dark"
+ },
+ {
+  "id": "hud-p_ex120",
+  "kind": "face",
+  "asset": "obj/P_EX120.a.us",
+  "title": "Sora, old clothes (start of the game)",
+  "group": "HUD: Sora",
+  "who": "Sora",
+  "width": 1024,
+  "height": 512,
+  "pieces": [
+   {
+    "tex": 8,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 512
+   }
+  ],
+  "slots": [
+   [
+    13,
+    27,
+    262,
+    325
+   ],
+   [
+    293,
+    25,
+    262,
+    325
+   ],
+   [
+    581,
+    29,
+    262,
+    325
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_lm100",
+  "kind": "face",
+  "asset": "obj/P_LM100.a.us",
+  "title": "Sora, Atlantica",
+  "group": "HUD: Sora",
+  "who": "Sora",
+  "width": 1024,
+  "height": 512,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 512
+   }
+  ],
+  "slots": [
+   [
+    13,
+    1,
+    262,
+    315
+   ],
+   [
+    293,
+    1,
+    262,
+    315
+   ],
+   [
+    581,
+    1,
+    262,
+    315
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_lk100",
+  "kind": "face",
+  "asset": "obj/P_LK100.a.us",
+  "title": "Sora, Pride Lands",
+  "group": "HUD: Sora",
+  "who": "Sora",
+  "width": 1024,
+  "height": 512,
+  "pieces": [
+   {
+    "tex": 5,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 512
+   }
+  ],
+  "slots": [
+   [
+    13,
+    20,
+    262,
+    325
+   ],
+   [
+    293,
+    20,
+    262,
+    325
+   ],
+   [
+    581,
+    20,
+    262,
+    325
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_ex100_nm",
+  "kind": "face",
+  "asset": "obj/P_EX100_NM.a.us",
+  "title": "Sora, Halloween Town",
+  "group": "HUD: Sora, Halloween Town",
+  "who": "Sora",
+  "width": 1024,
+  "height": 512,
+  "pieces": [
+   {
+    "tex": 8,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 512
+   }
+  ],
+  "slots": [
+   [
+    13,
+    27,
+    262,
+    325
+   ],
+   [
+    293,
+    28,
+    262,
+    325
+   ],
+   [
+    581,
+    26,
+    262,
+    325
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_ex100_nm_btlf",
+  "kind": "face",
+  "asset": "obj/P_EX100_NM_BTLF.a.us",
+  "title": "Sora, Halloween Town, Valor Form",
+  "group": "HUD: Sora, Halloween Town",
+  "who": "Sora",
+  "width": 1024,
+  "height": 512,
+  "pieces": [
+   {
+    "tex": 4,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 512
+   }
+  ],
+  "slots": [
+   [
+    13,
+    26,
+    262,
+    325
+   ],
+   [
+    293,
+    26,
+    262,
+    325
+   ],
+   [
+    581,
+    26,
+    262,
+    325
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_ex100_nm_magf",
+  "kind": "face",
+  "asset": "obj/P_EX100_NM_MAGF.a.us",
+  "title": "Sora, Halloween Town, Wisdom Form",
+  "group": "HUD: Sora, Halloween Town",
+  "who": "Sora",
+  "width": 1024,
+  "height": 512,
+  "pieces": [
+   {
+    "tex": 2,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 512
+   }
+  ],
+  "slots": [
+   [
+    13,
+    26,
+    262,
+    325
+   ],
+   [
+    293,
+    27,
+    262,
+    325
+   ],
+   [
+    581,
+    26,
+    262,
+    325
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_ex100_nm_kh1f",
+  "kind": "face",
+  "asset": "obj/P_EX100_NM_KH1F.a.us",
+  "title": "Sora, Halloween Town, Limit Form",
+  "group": "HUD: Sora, Halloween Town",
+  "who": "Sora",
+  "width": 1024,
+  "height": 512,
+  "pieces": [
+   {
+    "tex": 9,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 512
+   }
+  ],
+  "slots": [
+   [
+    13,
+    27,
+    262,
+    325
+   ],
+   [
+    293,
+    28,
+    262,
+    325
+   ],
+   [
+    581,
+    26,
+    262,
+    325
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_ex100_nm_trif",
+  "kind": "face",
+  "asset": "obj/P_EX100_NM_TRIF.a.us",
+  "title": "Sora, Halloween Town, Master Form",
+  "group": "HUD: Sora, Halloween Town",
+  "who": "Sora",
+  "width": 1024,
+  "height": 512,
+  "pieces": [
+   {
+    "tex": 5,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 512
+   }
+  ],
+  "slots": [
+   [
+    13,
+    26,
+    262,
+    325
+   ],
+   [
+    293,
+    28,
+    262,
+    325
+   ],
+   [
+    581,
+    26,
+    262,
+    325
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_ex100_nm_ultf",
+  "kind": "face",
+  "asset": "obj/P_EX100_NM_ULTF.a.us",
+  "title": "Sora, Halloween Town, Final Form",
+  "group": "HUD: Sora, Halloween Town",
+  "who": "Sora",
+  "width": 1024,
+  "height": 512,
+  "pieces": [
+   {
+    "tex": 10,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 512
+   }
+  ],
+  "slots": [
+   [
+    13,
+    28,
+    262,
+    325
+   ],
+   [
+    293,
+    27,
+    262,
+    325
+   ],
+   [
+    581,
+    26,
+    262,
+    325
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_ex100_nm_htlf",
+  "kind": "face",
+  "asset": "obj/P_EX100_NM_HTLF.a.us",
+  "title": "Sora, Halloween Town, Anti Form",
+  "group": "HUD: Sora, Halloween Town",
+  "who": "Sora",
+  "width": 1024,
+  "height": 512,
+  "pieces": [
+   {
+    "tex": 3,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 512
+   }
+  ],
+  "slots": [
+   [
+    13,
+    27,
+    262,
+    325
+   ],
+   [
+    293,
+    27,
+    262,
+    325
+   ],
+   [
+    581,
+    27,
+    262,
+    325
+   ]
+  ],
+  "tone": "dark"
+ },
+ {
+  "id": "hud-p_ex100_xm",
+  "kind": "face",
+  "asset": "obj/P_EX100_XM.a.us",
+  "title": "Sora, Christmas Town",
+  "group": "HUD: Sora, Christmas Town",
+  "who": "Sora",
+  "width": 512,
+  "height": 1024,
+  "pieces": [
+   {
+    "tex": 8,
+    "x": 0,
+    "y": 0,
+    "w": 512,
+    "h": 1024
+   }
+  ],
+  "slots": [
+   [
+    173,
+    5,
+    262,
+    315
+   ],
+   [
+    173,
+    349,
+    262,
+    315
+   ],
+   [
+    173,
+    689,
+    262,
+    315
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_ex100_xm_btlf",
+  "kind": "face",
+  "asset": "obj/P_EX100_XM_BTLF.a.us",
+  "title": "Sora, Christmas Town, Valor Form",
+  "group": "HUD: Sora, Christmas Town",
+  "who": "Sora",
+  "width": 512,
+  "height": 1024,
+  "pieces": [
+   {
+    "tex": 4,
+    "x": 0,
+    "y": 0,
+    "w": 512,
+    "h": 1024
+   }
+  ],
+  "slots": [
+   [
+    173,
+    5,
+    262,
+    315
+   ],
+   [
+    173,
+    349,
+    262,
+    315
+   ],
+   [
+    173,
+    689,
+    262,
+    315
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_ex100_xm_magf",
+  "kind": "face",
+  "asset": "obj/P_EX100_XM_MAGF.a.us",
+  "title": "Sora, Christmas Town, Wisdom Form",
+  "group": "HUD: Sora, Christmas Town",
+  "who": "Sora",
+  "width": 512,
+  "height": 1024,
+  "pieces": [
+   {
+    "tex": 2,
+    "x": 0,
+    "y": 0,
+    "w": 512,
+    "h": 1024
+   }
+  ],
+  "slots": [
+   [
+    173,
+    5,
+    262,
+    315
+   ],
+   [
+    173,
+    349,
+    262,
+    315
+   ],
+   [
+    173,
+    689,
+    262,
+    315
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_ex100_xm_kh1f",
+  "kind": "face",
+  "asset": "obj/P_EX100_XM_KH1F.a.us",
+  "title": "Sora, Christmas Town, Limit Form",
+  "group": "HUD: Sora, Christmas Town",
+  "who": "Sora",
+  "width": 512,
+  "height": 1024,
+  "pieces": [
+   {
+    "tex": 9,
+    "x": 0,
+    "y": 0,
+    "w": 512,
+    "h": 1024
+   }
+  ],
+  "slots": [
+   [
+    173,
+    5,
+    262,
+    315
+   ],
+   [
+    173,
+    349,
+    262,
+    315
+   ],
+   [
+    173,
+    689,
+    262,
+    315
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_ex100_xm_trif",
+  "kind": "face",
+  "asset": "obj/P_EX100_XM_TRIF.a.us",
+  "title": "Sora, Christmas Town, Master Form",
+  "group": "HUD: Sora, Christmas Town",
+  "who": "Sora",
+  "width": 512,
+  "height": 1024,
+  "pieces": [
+   {
+    "tex": 5,
+    "x": 0,
+    "y": 0,
+    "w": 512,
+    "h": 1024
+   }
+  ],
+  "slots": [
+   [
+    173,
+    5,
+    262,
+    315
+   ],
+   [
+    173,
+    349,
+    262,
+    315
+   ],
+   [
+    173,
+    689,
+    262,
+    315
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_ex100_xm_ultf",
+  "kind": "face",
+  "asset": "obj/P_EX100_XM_ULTF.a.us",
+  "title": "Sora, Christmas Town, Final Form",
+  "group": "HUD: Sora, Christmas Town",
+  "who": "Sora",
+  "width": 512,
+  "height": 1024,
+  "pieces": [
+   {
+    "tex": 10,
+    "x": 0,
+    "y": 0,
+    "w": 512,
+    "h": 1024
+   }
+  ],
+  "slots": [
+   [
+    173,
+    5,
+    262,
+    315
+   ],
+   [
+    173,
+    349,
+    262,
+    315
+   ],
+   [
+    173,
+    689,
+    262,
+    315
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_ex100_xm_htlf",
+  "kind": "face",
+  "asset": "obj/P_EX100_XM_HTLF.a.us",
+  "title": "Sora, Christmas Town, Anti Form",
+  "group": "HUD: Sora, Christmas Town",
+  "who": "Sora",
+  "width": 512,
+  "height": 1024,
+  "pieces": [
+   {
+    "tex": 3,
+    "x": 0,
+    "y": 0,
+    "w": 512,
+    "h": 1024
+   }
+  ],
+  "slots": [
+   [
+    173,
+    5,
+    262,
+    316
+   ],
+   [
+    173,
+    349,
+    262,
+    316
+   ],
+   [
+    173,
+    689,
+    262,
+    316
+   ]
+  ],
+  "tone": "dark"
+ },
+ {
+  "id": "hud-p_ex100_tr",
+  "kind": "face",
+  "asset": "obj/P_EX100_TR.a.us",
+  "title": "Sora, Space Paranoids",
+  "group": "HUD: Sora, Space Paranoids",
+  "who": "Sora",
+  "width": 1024,
+  "height": 512,
+  "pieces": [
+   {
+    "tex": 8,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 512
+   }
+  ],
+  "slots": [
+   [
+    57,
+    1,
+    262,
+    320
+   ],
+   [
+    381,
+    1,
+    262,
+    320
+   ],
+   [
+    709,
+    1,
+    262,
+    316
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_ex100_tr_btlf",
+  "kind": "face",
+  "asset": "obj/P_EX100_TR_BTLF.a.us",
+  "title": "Sora, Space Paranoids, Valor Form",
+  "group": "HUD: Sora, Space Paranoids",
+  "who": "Sora",
+  "width": 1024,
+  "height": 512,
+  "pieces": [
+   {
+    "tex": 4,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 512
+   }
+  ],
+  "slots": [
+   [
+    57,
+    1,
+    262,
+    320
+   ],
+   [
+    381,
+    1,
+    262,
+    320
+   ],
+   [
+    709,
+    1,
+    262,
+    316
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_ex100_tr_magf",
+  "kind": "face",
+  "asset": "obj/P_EX100_TR_MAGF.a.us",
+  "title": "Sora, Space Paranoids, Wisdom Form",
+  "group": "HUD: Sora, Space Paranoids",
+  "who": "Sora",
+  "width": 1024,
+  "height": 512,
+  "pieces": [
+   {
+    "tex": 2,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 512
+   }
+  ],
+  "slots": [
+   [
+    57,
+    1,
+    262,
+    320
+   ],
+   [
+    381,
+    1,
+    262,
+    320
+   ],
+   [
+    709,
+    1,
+    262,
+    316
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_ex100_tr_kh1f",
+  "kind": "face",
+  "asset": "obj/P_EX100_TR_KH1F.a.us",
+  "title": "Sora, Space Paranoids, Limit Form",
+  "group": "HUD: Sora, Space Paranoids",
+  "who": "Sora",
+  "width": 1024,
+  "height": 512,
+  "pieces": [
+   {
+    "tex": 9,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 512
+   }
+  ],
+  "slots": [
+   [
+    57,
+    1,
+    262,
+    322
+   ],
+   [
+    381,
+    1,
+    262,
+    322
+   ],
+   [
+    709,
+    1,
+    262,
+    318
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_ex100_tr_trif",
+  "kind": "face",
+  "asset": "obj/P_EX100_TR_TRIF.a.us",
+  "title": "Sora, Space Paranoids, Master Form",
+  "group": "HUD: Sora, Space Paranoids",
+  "who": "Sora",
+  "width": 1024,
+  "height": 512,
+  "pieces": [
+   {
+    "tex": 5,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 512
+   }
+  ],
+  "slots": [
+   [
+    57,
+    1,
+    262,
+    320
+   ],
+   [
+    381,
+    1,
+    262,
+    320
+   ],
+   [
+    709,
+    1,
+    262,
+    316
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_ex100_tr_ultf",
+  "kind": "face",
+  "asset": "obj/P_EX100_TR_ULTF.a.us",
+  "title": "Sora, Space Paranoids, Final Form",
+  "group": "HUD: Sora, Space Paranoids",
+  "who": "Sora",
+  "width": 1024,
+  "height": 512,
+  "pieces": [
+   {
+    "tex": 10,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 512
+   }
+  ],
+  "slots": [
+   [
+    57,
+    1,
+    262,
+    320
+   ],
+   [
+    381,
+    1,
+    262,
+    320
+   ],
+   [
+    709,
+    1,
+    262,
+    316
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_ex100_tr_htlf",
+  "kind": "face",
+  "asset": "obj/P_EX100_TR_HTLF.a.us",
+  "title": "Sora, Space Paranoids, Anti Form",
+  "group": "HUD: Sora, Space Paranoids",
+  "who": "Sora",
+  "width": 1024,
+  "height": 512,
+  "pieces": [
+   {
+    "tex": 3,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 512
+   }
+  ],
+  "slots": [
+   [
+    57,
+    1,
+    262,
+    320
+   ],
+   [
+    381,
+    1,
+    262,
+    320
+   ],
+   [
+    709,
+    1,
+    262,
+    316
+   ]
+  ],
+  "tone": "dark"
+ },
+ {
+  "id": "hud-p_ex100_wi",
+  "kind": "face",
+  "asset": "obj/P_EX100_WI.a.us",
+  "title": "Sora, Timeless River",
+  "group": "HUD: Sora, Timeless River",
+  "who": "Sora",
+  "width": 1024,
+  "height": 512,
+  "pieces": [
+   {
+    "tex": 8,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 512
+   }
+  ],
+  "slots": [
+   [
+    57,
+    1,
+    262,
+    318
+   ],
+   [
+    381,
+    1,
+    262,
+    318
+   ],
+   [
+    709,
+    1,
+    262,
+    314
+   ]
+  ],
+  "tone": "grey"
+ },
+ {
+  "id": "hud-p_ex100_wi_btlf",
+  "kind": "face",
+  "asset": "obj/P_EX100_WI_BTLF.a.us",
+  "title": "Sora, Timeless River, Valor Form",
+  "group": "HUD: Sora, Timeless River",
+  "who": "Sora",
+  "width": 1024,
+  "height": 512,
+  "pieces": [
+   {
+    "tex": 4,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 512
+   }
+  ],
+  "slots": [
+   [
+    57,
+    1,
+    262,
+    318
+   ],
+   [
+    381,
+    1,
+    262,
+    318
+   ],
+   [
+    709,
+    1,
+    262,
+    314
+   ]
+  ],
+  "tone": "grey"
+ },
+ {
+  "id": "hud-p_ex100_wi_magf",
+  "kind": "face",
+  "asset": "obj/P_EX100_WI_MAGF.a.us",
+  "title": "Sora, Timeless River, Wisdom Form",
+  "group": "HUD: Sora, Timeless River",
+  "who": "Sora",
+  "width": 1024,
+  "height": 512,
+  "pieces": [
+   {
+    "tex": 2,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 512
+   }
+  ],
+  "slots": [
+   [
+    57,
+    1,
+    262,
+    318
+   ],
+   [
+    381,
+    1,
+    262,
+    318
+   ],
+   [
+    709,
+    1,
+    262,
+    314
+   ]
+  ],
+  "tone": "grey"
+ },
+ {
+  "id": "hud-p_ex100_wi_kh1f",
+  "kind": "face",
+  "asset": "obj/P_EX100_WI_KH1F.a.us",
+  "title": "Sora, Timeless River, Limit Form",
+  "group": "HUD: Sora, Timeless River",
+  "who": "Sora",
+  "width": 1024,
+  "height": 512,
+  "pieces": [
+   {
+    "tex": 9,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 512
+   }
+  ],
+  "slots": [
+   [
+    57,
+    1,
+    262,
+    318
+   ],
+   [
+    381,
+    1,
+    262,
+    318
+   ],
+   [
+    709,
+    1,
+    262,
+    314
+   ]
+  ],
+  "tone": "grey"
+ },
+ {
+  "id": "hud-p_ex100_wi_trif",
+  "kind": "face",
+  "asset": "obj/P_EX100_WI_TRIF.a.us",
+  "title": "Sora, Timeless River, Master Form",
+  "group": "HUD: Sora, Timeless River",
+  "who": "Sora",
+  "width": 1024,
+  "height": 512,
+  "pieces": [
+   {
+    "tex": 5,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 512
+   }
+  ],
+  "slots": [
+   [
+    57,
+    1,
+    262,
+    318
+   ],
+   [
+    381,
+    1,
+    262,
+    318
+   ],
+   [
+    709,
+    1,
+    262,
+    314
+   ]
+  ],
+  "tone": "grey"
+ },
+ {
+  "id": "hud-p_ex100_wi_ultf",
+  "kind": "face",
+  "asset": "obj/P_EX100_WI_ULTF.a.us",
+  "title": "Sora, Timeless River, Final Form",
+  "group": "HUD: Sora, Timeless River",
+  "who": "Sora",
+  "width": 1024,
+  "height": 512,
+  "pieces": [
+   {
+    "tex": 10,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 512
+   }
+  ],
+  "slots": [
+   [
+    57,
+    1,
+    262,
+    318
+   ],
+   [
+    381,
+    1,
+    262,
+    318
+   ],
+   [
+    709,
+    1,
+    262,
+    314
+   ]
+  ],
+  "tone": "grey"
+ },
+ {
+  "id": "hud-p_ex100_wi_htlf",
+  "kind": "face",
+  "asset": "obj/P_EX100_WI_HTLF.a.us",
+  "title": "Sora, Timeless River, Anti Form",
+  "group": "HUD: Sora, Timeless River",
+  "who": "Sora",
+  "width": 1024,
+  "height": 512,
+  "pieces": [
+   {
+    "tex": 3,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 512
+   }
+  ],
+  "slots": [
+   [
+    57,
+    1,
+    262,
+    320
+   ],
+   [
+    381,
+    1,
+    262,
+    320
+   ],
+   [
+    709,
+    1,
+    262,
+    316
+   ]
+  ],
+  "tone": "dark"
+ },
+ {
+  "id": "hud-p_ex020",
+  "kind": "face",
+  "asset": "obj/P_EX020.a.us",
+  "title": "Donald",
+  "group": "HUD: Donald and Goofy",
+  "who": "Donald",
+  "width": 192,
+  "height": 192,
+  "pieces": [
+   {
+    "tex": 6,
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 192
+   }
+  ],
+  "slots": [
+   [
+    17,
+    20,
+    150,
+    150
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_ex020_nm",
+  "kind": "face",
+  "asset": "obj/P_EX020_NM.a.us",
+  "title": "Donald, Halloween Town",
+  "group": "HUD: Donald and Goofy",
+  "who": "Donald",
+  "width": 192,
+  "height": 192,
+  "pieces": [
+   {
+    "tex": 6,
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 192
+   }
+  ],
+  "slots": [
+   [
+    17,
+    19,
+    150,
+    150
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_ex020_xm",
+  "kind": "face",
+  "asset": "obj/P_EX020_XM.a.us",
+  "title": "Donald, Christmas Town",
+  "group": "HUD: Donald and Goofy",
+  "who": "Donald",
+  "width": 192,
+  "height": 192,
+  "pieces": [
+   {
+    "tex": 6,
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 192
+   }
+  ],
+  "slots": [
+   [
+    17,
+    20,
+    150,
+    150
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_ex020_tr",
+  "kind": "face",
+  "asset": "obj/P_EX020_TR.a.us",
+  "title": "Donald, Space Paranoids",
+  "group": "HUD: Donald and Goofy",
+  "who": "Donald",
+  "width": 192,
+  "height": 192,
+  "pieces": [
+   {
+    "tex": 6,
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 192
+   }
+  ],
+  "slots": [
+   [
+    17,
+    20,
+    150,
+    150
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_wi020",
+  "kind": "face",
+  "asset": "obj/P_WI020.a.us",
+  "title": "Donald, Timeless River",
+  "group": "HUD: Donald and Goofy",
+  "who": "Donald",
+  "width": 192,
+  "height": 192,
+  "pieces": [
+   {
+    "tex": 6,
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 192
+   }
+  ],
+  "slots": [
+   [
+    17,
+    20,
+    150,
+    150
+   ]
+  ],
+  "tone": "grey"
+ },
+ {
+  "id": "hud-p_lk020",
+  "kind": "face",
+  "asset": "obj/P_LK020.a.us",
+  "title": "Donald, Pride Lands",
+  "group": "HUD: Donald and Goofy",
+  "who": "Donald",
+  "width": 192,
+  "height": 192,
+  "pieces": [
+   {
+    "tex": 6,
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 192
+   }
+  ],
+  "slots": [
+   [
+    17,
+    17,
+    150,
+    150
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_ex030",
+  "kind": "face",
+  "asset": "obj/P_EX030.a.us",
+  "title": "Goofy",
+  "group": "HUD: Donald and Goofy",
+  "who": "Goofy",
+  "width": 192,
+  "height": 192,
+  "pieces": [
+   {
+    "tex": 2,
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 192
+   }
+  ],
+  "slots": [
+   [
+    17,
+    21,
+    150,
+    150
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_ex030_nm",
+  "kind": "face",
+  "asset": "obj/P_EX030_NM.a.us",
+  "title": "Goofy, Halloween Town",
+  "group": "HUD: Donald and Goofy",
+  "who": "Goofy",
+  "width": 192,
+  "height": 192,
+  "pieces": [
+   {
+    "tex": 2,
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 192
+   }
+  ],
+  "slots": [
+   [
+    17,
+    20,
+    150,
+    150
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_ex030_xm",
+  "kind": "face",
+  "asset": "obj/P_EX030_XM.a.us",
+  "title": "Goofy, Christmas Town",
+  "group": "HUD: Donald and Goofy",
+  "who": "Goofy",
+  "width": 192,
+  "height": 192,
+  "pieces": [
+   {
+    "tex": 2,
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 192
+   }
+  ],
+  "slots": [
+   [
+    17,
+    40,
+    150,
+    150
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_ex030_tr",
+  "kind": "face",
+  "asset": "obj/P_EX030_TR.a.us",
+  "title": "Goofy, Space Paranoids",
+  "group": "HUD: Donald and Goofy",
+  "who": "Goofy",
+  "width": 192,
+  "height": 192,
+  "pieces": [
+   {
+    "tex": 2,
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 192
+   }
+  ],
+  "slots": [
+   [
+    17,
+    20,
+    150,
+    150
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_wi030",
+  "kind": "face",
+  "asset": "obj/P_WI030.a.us",
+  "title": "Goofy, Timeless River",
+  "group": "HUD: Donald and Goofy",
+  "who": "Goofy",
+  "width": 192,
+  "height": 192,
+  "pieces": [
+   {
+    "tex": 2,
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 192
+   }
+  ],
+  "slots": [
+   [
+    17,
+    16,
+    150,
+    150
+   ]
+  ],
+  "tone": "grey"
+ },
+ {
+  "id": "hud-p_lk030",
+  "kind": "face",
+  "asset": "obj/P_LK030.a.us",
+  "title": "Goofy, Pride Lands",
+  "group": "HUD: Donald and Goofy",
+  "who": "Goofy",
+  "width": 192,
+  "height": 192,
+  "pieces": [
+   {
+    "tex": 2,
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 192
+   }
+  ],
+  "slots": [
+   [
+    17,
+    20,
+    150,
+    150
+   ]
   ]
  },
  {
   "id": "hud-p_eh000",
   "kind": "face",
   "asset": "obj/P_EH000.a.us",
-  "title": "HUD face: Riku (P_EH000)",
+  "title": "Riku",
+  "group": "HUD: Riku, Roxas and guests",
+  "who": "Riku",
   "width": 192,
   "height": 192,
   "pieces": [
@@ -817,14 +2627,133 @@
     "y": 0,
     "w": 192,
     "h": 192
+   }
+  ],
+  "slots": [
+   [
+    17,
+    20,
+    150,
+    150
+   ]
+  ],
+  "also": [
+   {
+    "asset": "obj/P_EH000_LAST.a.us",
+    "tex": 6
+   },
+   {
+    "asset": "obj/P_EH000_SIDECAR.a.us",
+    "tex": 0
    }
   ]
  },
  {
-  "id": "hud-p_eh000_last",
+  "id": "hud-p_ex110",
   "kind": "face",
-  "asset": "obj/P_EH000_LAST.a.us",
-  "title": "HUD face: Riku, final fight (P_EH000_LAST)",
+  "asset": "obj/P_EX110.a.us",
+  "title": "Roxas",
+  "group": "HUD: Riku, Roxas and guests",
+  "who": "Roxas",
+  "width": 1024,
+  "height": 512,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 512
+   }
+  ],
+  "slots": [
+   [
+    13,
+    1,
+    262,
+    324
+   ],
+   [
+    293,
+    1,
+    262,
+    324
+   ],
+   [
+    581,
+    8,
+    262,
+    325
+   ]
+  ],
+  "also": [
+   {
+    "asset": "obj/P_EX110_BTLF.a.us",
+    "tex": 0
+   }
+  ]
+ },
+ {
+  "id": "hud-p_al000",
+  "kind": "face",
+  "asset": "obj/P_AL000.a.us",
+  "title": "Aladdin",
+  "group": "HUD: Riku, Roxas and guests",
+  "who": "Aladdin",
+  "width": 192,
+  "height": 192,
+  "pieces": [
+   {
+    "tex": 2,
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 192
+   }
+  ],
+  "slots": [
+   [
+    17,
+    20,
+    150,
+    150
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_he000",
+  "kind": "face",
+  "asset": "obj/P_HE000.a.us",
+  "title": "Auron",
+  "group": "HUD: Riku, Roxas and guests",
+  "who": "Auron",
+  "width": 192,
+  "height": 192,
+  "pieces": [
+   {
+    "tex": 3,
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 192
+   }
+  ],
+  "slots": [
+   [
+    17,
+    20,
+    150,
+    150
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_bb000",
+  "kind": "face",
+  "asset": "obj/P_BB000.a.us",
+  "title": "Beast",
+  "group": "HUD: Riku, Roxas and guests",
+  "who": "Beast",
   "width": 192,
   "height": 192,
   "pieces": [
@@ -835,13 +2764,280 @@
     "w": 192,
     "h": 192
    }
+  ],
+  "slots": [
+   [
+    17,
+    36,
+    150,
+    150
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_ca000",
+  "kind": "face",
+  "asset": "obj/P_CA000.a.us",
+  "title": "Jack Sparrow",
+  "group": "HUD: Riku, Roxas and guests",
+  "who": "Jack Sparrow",
+  "width": 192,
+  "height": 192,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 192
+   }
+  ],
+  "slots": [
+   [
+    17,
+    20,
+    150,
+    150
+   ]
+  ],
+  "also": [
+   {
+    "asset": "obj/P_CA000_HUMAN.a.us",
+    "tex": 0
+   },
+   {
+    "asset": "obj/P_CA000_HUMAN_LOW.a.us",
+    "tex": 5
+   },
+   {
+    "asset": "obj/P_CA000_LOW.a.us",
+    "tex": 5
+   }
+  ]
+ },
+ {
+  "id": "hud-p_nm000",
+  "kind": "face",
+  "asset": "obj/P_NM000.a.us",
+  "title": "Jack Skellington",
+  "group": "HUD: Riku, Roxas and guests",
+  "who": "Jack Skellington",
+  "width": 192,
+  "height": 192,
+  "pieces": [
+   {
+    "tex": 5,
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 192
+   }
+  ],
+  "slots": [
+   [
+    17,
+    22,
+    150,
+    150
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_nm000_santa",
+  "kind": "face",
+  "asset": "obj/P_NM000_SANTA.a.us",
+  "title": "Jack Skellington, Sandy Claws",
+  "group": "HUD: Riku, Roxas and guests",
+  "who": "Jack Skellington",
+  "width": 192,
+  "height": 192,
+  "pieces": [
+   {
+    "tex": 5,
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 192
+   }
+  ],
+  "slots": [
+   [
+    17,
+    20,
+    150,
+    150
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_mu000",
+  "kind": "face",
+  "asset": "obj/P_MU000.a.us",
+  "title": "Mulan",
+  "group": "HUD: Riku, Roxas and guests",
+  "who": "Mulan",
+  "width": 192,
+  "height": 192,
+  "pieces": [
+   {
+    "tex": 4,
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 192
+   }
+  ],
+  "slots": [
+   [
+    17,
+    20,
+    150,
+    150
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_mu010",
+  "kind": "face",
+  "asset": "obj/P_MU010.a.us",
+  "title": "Ping",
+  "group": "HUD: Riku, Roxas and guests",
+  "who": "Ping",
+  "width": 192,
+  "height": 192,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 192
+   }
+  ],
+  "slots": [
+   [
+    17,
+    20,
+    150,
+    150
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_lk000",
+  "kind": "face",
+  "asset": "obj/P_LK000.a.us",
+  "title": "Simba",
+  "group": "HUD: Riku, Roxas and guests",
+  "who": "Simba",
+  "width": 192,
+  "height": 192,
+  "pieces": [
+   {
+    "tex": 8,
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 192
+   }
+  ],
+  "slots": [
+   [
+    17,
+    19,
+    150,
+    150
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_tr000",
+  "kind": "face",
+  "asset": "obj/P_TR000.a.us",
+  "title": "Tron",
+  "group": "HUD: Riku, Roxas and guests",
+  "who": "Tron",
+  "width": 192,
+  "height": 192,
+  "pieces": [
+   {
+    "tex": 3,
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 192
+   }
+  ],
+  "slots": [
+   [
+    17,
+    20,
+    150,
+    150
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_al010",
+  "kind": "face",
+  "asset": "obj/P_AL010.a.us",
+  "title": "Genie",
+  "group": "HUD: Riku, Roxas and guests",
+  "who": "Genie",
+  "width": 256,
+  "height": 256,
+  "pieces": [
+   {
+    "tex": 21,
+    "x": 0,
+    "y": 0,
+    "w": 256,
+    "h": 256
+   }
+  ],
+  "slots": [
+   [
+    14,
+    38,
+    220,
+    215
+   ]
+  ]
+ },
+ {
+  "id": "hud-p_ex330",
+  "kind": "face",
+  "asset": "obj/P_EX330.a.us",
+  "title": "Peter Pan",
+  "group": "HUD: Riku, Roxas and guests",
+  "who": "Peter Pan",
+  "width": 256,
+  "height": 256,
+  "pieces": [
+   {
+    "tex": 10,
+    "x": 0,
+    "y": 0,
+    "w": 256,
+    "h": 256
+   }
+  ],
+  "slots": [
+   [
+    14,
+    14,
+    220,
+    215
+   ]
   ]
  },
  {
   "id": "face-p_ex100",
   "kind": "face",
   "asset": "menu/shopface/p_ex100.bin",
-  "title": "Sora (p_ex100)",
+  "title": "Sora",
+  "group": "Menu faces",
+  "who": "Sora",
   "width": 384,
   "height": 384,
   "pieces": [
@@ -852,98 +3048,23 @@
     "w": 384,
     "h": 384
    }
-  ]
- },
- {
-  "id": "face-p_ex100_10",
-  "kind": "face",
-  "asset": "menu/shopface/p_ex100_10.bin",
-  "title": "Sora, Halloween Town (p_ex100_10)",
-  "width": 192,
-  "height": 192,
-  "pieces": [
-   {
-    "tex": 0,
-    "x": 0,
-    "y": 0,
-    "w": 192,
-    "h": 192
-   }
-  ]
- },
- {
-  "id": "face-p_ex100_20",
-  "kind": "face",
-  "asset": "menu/shopface/p_ex100_20.bin",
-  "title": "Sora, Space Paranoids (p_ex100_20)",
-  "width": 384,
-  "height": 384,
-  "pieces": [
-   {
-    "tex": 0,
-    "x": 0,
-    "y": 0,
-    "w": 384,
-    "h": 384
-   }
-  ]
- },
- {
-  "id": "face-p_ex100_30",
-  "kind": "face",
-  "asset": "menu/shopface/p_ex100_30.bin",
-  "title": "Sora, Timeless River (p_ex100_30)",
-  "width": 384,
-  "height": 384,
-  "pieces": [
-   {
-    "tex": 0,
-    "x": 0,
-    "y": 0,
-    "w": 384,
-    "h": 384
-   }
-  ]
- },
- {
-  "id": "face-p_lk100",
-  "kind": "face",
-  "asset": "menu/shopface/p_lk100.bin",
-  "title": "Sora, Pride Lands (p_lk100)",
-  "width": 384,
-  "height": 384,
-  "pieces": [
-   {
-    "tex": 0,
-    "x": 0,
-    "y": 0,
-    "w": 384,
-    "h": 384
-   }
-  ]
- },
- {
-  "id": "face-p_xm100",
-  "kind": "face",
-  "asset": "menu/shopface/p_xm100.bin",
-  "title": "Sora, Christmas Town (p_xm100)",
-  "width": 384,
-  "height": 384,
-  "pieces": [
-   {
-    "tex": 0,
-    "x": 0,
-    "y": 0,
-    "w": 384,
-    "h": 384
-   }
+  ],
+  "slots": [
+   [
+    0,
+    10,
+    384,
+    367
+   ]
   ]
  },
  {
   "id": "face-p_ex120",
   "kind": "face",
   "asset": "menu/shopface/p_ex120.bin",
-  "title": "Sora (second copy) (p_ex120)",
+  "title": "Sora, old clothes (start of the game)",
+  "group": "Menu faces",
+  "who": "Sora",
   "width": 384,
   "height": 384,
   "pieces": [
@@ -954,13 +3075,159 @@
     "w": 384,
     "h": 384
    }
+  ],
+  "slots": [
+   [
+    0,
+    11,
+    384,
+    366
+   ]
+  ]
+ },
+ {
+  "id": "face-p_ex100_10",
+  "kind": "face",
+  "asset": "menu/shopface/p_ex100_10.bin",
+  "title": "Sora, Halloween Town",
+  "group": "Menu faces",
+  "who": "Sora",
+  "width": 192,
+  "height": 192,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 192
+   }
+  ],
+  "slots": [
+   [
+    0,
+    0,
+    192,
+    190
+   ]
+  ]
+ },
+ {
+  "id": "face-p_xm100",
+  "kind": "face",
+  "asset": "menu/shopface/p_xm100.bin",
+  "title": "Sora, Christmas Town",
+  "group": "Menu faces",
+  "who": "Sora",
+  "width": 384,
+  "height": 384,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  ],
+  "slots": [
+   [
+    7,
+    41,
+    377,
+    336
+   ]
+  ]
+ },
+ {
+  "id": "face-p_ex100_20",
+  "kind": "face",
+  "asset": "menu/shopface/p_ex100_20.bin",
+  "title": "Sora, Space Paranoids",
+  "group": "Menu faces",
+  "who": "Sora",
+  "width": 384,
+  "height": 384,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  ],
+  "slots": [
+   [
+    3,
+    36,
+    375,
+    341
+   ]
+  ]
+ },
+ {
+  "id": "face-p_ex100_30",
+  "kind": "face",
+  "asset": "menu/shopface/p_ex100_30.bin",
+  "title": "Sora, Timeless River",
+  "group": "Menu faces",
+  "who": "Sora",
+  "width": 384,
+  "height": 384,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  ],
+  "slots": [
+   [
+    6,
+    0,
+    356,
+    377
+   ]
+  ],
+  "tone": "grey"
+ },
+ {
+  "id": "face-p_lk100",
+  "kind": "face",
+  "asset": "menu/shopface/p_lk100.bin",
+  "title": "Sora, Pride Lands",
+  "group": "Menu faces",
+  "who": "Sora",
+  "width": 384,
+  "height": 384,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  ],
+  "slots": [
+   [
+    17,
+    5,
+    348,
+    372
+   ]
   ]
  },
  {
   "id": "face-p_ex110",
   "kind": "face",
   "asset": "menu/shopface/p_ex110.bin",
-  "title": "Roxas (p_ex110)",
+  "title": "Roxas",
+  "group": "Menu faces",
+  "who": "Roxas",
   "width": 384,
   "height": 384,
   "pieces": [
@@ -971,13 +3238,23 @@
     "w": 384,
     "h": 384
    }
+  ],
+  "slots": [
+   [
+    35,
+    0,
+    306,
+    377
+   ]
   ]
  },
  {
   "id": "face-p_ex020",
   "kind": "face",
   "asset": "menu/shopface/p_ex020.bin",
-  "title": "Donald (p_ex020)",
+  "title": "Donald",
+  "group": "Menu faces",
+  "who": "Donald",
   "width": 384,
   "height": 384,
   "pieces": [
@@ -988,13 +3265,23 @@
     "w": 384,
     "h": 384
    }
+  ],
+  "slots": [
+   [
+    43,
+    59,
+    277,
+    318
+   ]
   ]
  },
  {
   "id": "face-p_ex020_10",
   "kind": "face",
   "asset": "menu/shopface/p_ex020_10.bin",
-  "title": "Donald, Halloween Town (p_ex020_10)",
+  "title": "Donald, Halloween Town",
+  "group": "Menu faces",
+  "who": "Donald",
   "width": 192,
   "height": 192,
   "pieces": [
@@ -1005,81 +3292,23 @@
     "w": 192,
     "h": 192
    }
-  ]
- },
- {
-  "id": "face-p_ex020_20",
-  "kind": "face",
-  "asset": "menu/shopface/p_ex020_20.bin",
-  "title": "Donald, Space Paranoids (p_ex020_20)",
-  "width": 384,
-  "height": 384,
-  "pieces": [
-   {
-    "tex": 0,
-    "x": 0,
-    "y": 0,
-    "w": 384,
-    "h": 384
-   }
-  ]
- },
- {
-  "id": "face-p_lk020",
-  "kind": "face",
-  "asset": "menu/shopface/p_lk020.bin",
-  "title": "Donald, Pride Lands (p_lk020)",
-  "width": 384,
-  "height": 384,
-  "pieces": [
-   {
-    "tex": 0,
-    "x": 0,
-    "y": 0,
-    "w": 384,
-    "h": 384
-   }
-  ]
- },
- {
-  "id": "face-p_lm020",
-  "kind": "face",
-  "asset": "menu/shopface/p_lm020.bin",
-  "title": "Donald, Atlantica (p_lm020)",
-  "width": 192,
-  "height": 192,
-  "pieces": [
-   {
-    "tex": 0,
-    "x": 0,
-    "y": 0,
-    "w": 192,
-    "h": 192
-   }
-  ]
- },
- {
-  "id": "face-p_wi020",
-  "kind": "face",
-  "asset": "menu/shopface/p_wi020.bin",
-  "title": "Donald, Timeless River (p_wi020)",
-  "width": 384,
-  "height": 384,
-  "pieces": [
-   {
-    "tex": 0,
-    "x": 0,
-    "y": 0,
-    "w": 384,
-    "h": 384
-   }
+  ],
+  "slots": [
+   [
+    0,
+    18,
+    192,
+    174
+   ]
   ]
  },
  {
   "id": "face-p_xm020",
   "kind": "face",
   "asset": "menu/shopface/p_xm020.bin",
-  "title": "Donald, Christmas Town (p_xm020)",
+  "title": "Donald, Christmas Town",
+  "group": "Menu faces",
+  "who": "Donald",
   "width": 384,
   "height": 384,
   "pieces": [
@@ -1090,13 +3319,132 @@
     "w": 384,
     "h": 384
    }
+  ],
+  "slots": [
+   [
+    67,
+    82,
+    251,
+    296
+   ]
+  ]
+ },
+ {
+  "id": "face-p_ex020_20",
+  "kind": "face",
+  "asset": "menu/shopface/p_ex020_20.bin",
+  "title": "Donald, Space Paranoids",
+  "group": "Menu faces",
+  "who": "Donald",
+  "width": 384,
+  "height": 384,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  ],
+  "slots": [
+   [
+    13,
+    40,
+    343,
+    337
+   ]
+  ]
+ },
+ {
+  "id": "face-p_wi020",
+  "kind": "face",
+  "asset": "menu/shopface/p_wi020.bin",
+  "title": "Donald, Timeless River",
+  "group": "Menu faces",
+  "who": "Donald",
+  "width": 384,
+  "height": 384,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  ],
+  "slots": [
+   [
+    0,
+    40,
+    375,
+    337
+   ]
+  ],
+  "tone": "grey"
+ },
+ {
+  "id": "face-p_lk020",
+  "kind": "face",
+  "asset": "menu/shopface/p_lk020.bin",
+  "title": "Donald, Pride Lands",
+  "group": "Menu faces",
+  "who": "Donald",
+  "width": 384,
+  "height": 384,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  ],
+  "slots": [
+   [
+    22,
+    0,
+    330,
+    370
+   ]
+  ]
+ },
+ {
+  "id": "face-p_lm020",
+  "kind": "face",
+  "asset": "menu/shopface/p_lm020.bin",
+  "title": "Donald, Atlantica",
+  "group": "Menu faces",
+  "who": "Donald",
+  "width": 192,
+  "height": 192,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 192
+   }
+  ],
+  "slots": [
+   [
+    49,
+    53,
+    85,
+    117
+   ]
   ]
  },
  {
   "id": "face-p_ex030",
   "kind": "face",
   "asset": "menu/shopface/p_ex030.bin",
-  "title": "Goofy (p_ex030)",
+  "title": "Goofy",
+  "group": "Menu faces",
+  "who": "Goofy",
   "width": 384,
   "height": 384,
   "pieces": [
@@ -1107,13 +3455,23 @@
     "w": 384,
     "h": 384
    }
+  ],
+  "slots": [
+   [
+    42,
+    6,
+    313,
+    371
+   ]
   ]
  },
  {
   "id": "face-p_ex030_10",
   "kind": "face",
   "asset": "menu/shopface/p_ex030_10.bin",
-  "title": "Goofy, Halloween Town (p_ex030_10)",
+  "title": "Goofy, Halloween Town",
+  "group": "Menu faces",
+  "who": "Goofy",
   "width": 192,
   "height": 192,
   "pieces": [
@@ -1124,81 +3482,23 @@
     "w": 192,
     "h": 192
    }
-  ]
- },
- {
-  "id": "face-p_ex030_20",
-  "kind": "face",
-  "asset": "menu/shopface/p_ex030_20.bin",
-  "title": "Goofy, Space Paranoids (p_ex030_20)",
-  "width": 384,
-  "height": 384,
-  "pieces": [
-   {
-    "tex": 0,
-    "x": 0,
-    "y": 0,
-    "w": 384,
-    "h": 384
-   }
-  ]
- },
- {
-  "id": "face-p_lk030",
-  "kind": "face",
-  "asset": "menu/shopface/p_lk030.bin",
-  "title": "Goofy, Pride Lands (p_lk030)",
-  "width": 384,
-  "height": 384,
-  "pieces": [
-   {
-    "tex": 0,
-    "x": 0,
-    "y": 0,
-    "w": 384,
-    "h": 384
-   }
-  ]
- },
- {
-  "id": "face-p_lm030",
-  "kind": "face",
-  "asset": "menu/shopface/p_lm030.bin",
-  "title": "Goofy, Atlantica (p_lm030)",
-  "width": 192,
-  "height": 192,
-  "pieces": [
-   {
-    "tex": 0,
-    "x": 0,
-    "y": 0,
-    "w": 192,
-    "h": 192
-   }
-  ]
- },
- {
-  "id": "face-p_wi030",
-  "kind": "face",
-  "asset": "menu/shopface/p_wi030.bin",
-  "title": "Goofy, Timeless River (p_wi030)",
-  "width": 384,
-  "height": 384,
-  "pieces": [
-   {
-    "tex": 0,
-    "x": 0,
-    "y": 0,
-    "w": 384,
-    "h": 384
-   }
+  ],
+  "slots": [
+   [
+    3,
+    0,
+    189,
+    190
+   ]
   ]
  },
  {
   "id": "face-p_xm030",
   "kind": "face",
   "asset": "menu/shopface/p_xm030.bin",
-  "title": "Goofy, Christmas Town (p_xm030)",
+  "title": "Goofy, Christmas Town",
+  "group": "Menu faces",
+  "who": "Goofy",
   "width": 384,
   "height": 384,
   "pieces": [
@@ -1209,13 +3509,23 @@
     "w": 384,
     "h": 384
    }
+  ],
+  "slots": [
+   [
+    28,
+    19,
+    321,
+    359
+   ]
   ]
  },
  {
-  "id": "face-p_al000",
+  "id": "face-p_ex030_20",
   "kind": "face",
-  "asset": "menu/shopface/p_al000.bin",
-  "title": "Aladdin (p_al000)",
+  "asset": "menu/shopface/p_ex030_20.bin",
+  "title": "Goofy, Space Paranoids",
+  "group": "Menu faces",
+  "who": "Goofy",
   "width": 384,
   "height": 384,
   "pieces": [
@@ -1226,13 +3536,23 @@
     "w": 384,
     "h": 384
    }
+  ],
+  "slots": [
+   [
+    31,
+    8,
+    341,
+    369
+   ]
   ]
  },
  {
-  "id": "face-p_bb000",
+  "id": "face-p_wi030",
   "kind": "face",
-  "asset": "menu/shopface/p_bb000.bin",
-  "title": "Beast (p_bb000)",
+  "asset": "menu/shopface/p_wi030.bin",
+  "title": "Goofy, Timeless River",
+  "group": "Menu faces",
+  "who": "Goofy",
   "width": 384,
   "height": 384,
   "pieces": [
@@ -1243,30 +3563,78 @@
     "w": 384,
     "h": 384
    }
+  ],
+  "slots": [
+   [
+    16,
+    3,
+    336,
+    360
+   ]
+  ],
+  "tone": "grey"
+ },
+ {
+  "id": "face-p_lk030",
+  "kind": "face",
+  "asset": "menu/shopface/p_lk030.bin",
+  "title": "Goofy, Pride Lands",
+  "group": "Menu faces",
+  "who": "Goofy",
+  "width": 384,
+  "height": 384,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  ],
+  "slots": [
+   [
+    11,
+    0,
+    341,
+    377
+   ]
   ]
  },
  {
-  "id": "face-p_ca000",
+  "id": "face-p_lm030",
   "kind": "face",
-  "asset": "menu/shopface/p_ca000.bin",
-  "title": "Jack Sparrow (p_ca000)",
-  "width": 384,
-  "height": 384,
+  "asset": "menu/shopface/p_lm030.bin",
+  "title": "Goofy, Atlantica",
+  "group": "Menu faces",
+  "who": "Goofy",
+  "width": 192,
+  "height": 192,
   "pieces": [
    {
     "tex": 0,
     "x": 0,
     "y": 0,
-    "w": 384,
-    "h": 384
+    "w": 192,
+    "h": 192
    }
+  ],
+  "slots": [
+   [
+    31,
+    24,
+    123,
+    146
+   ]
   ]
  },
  {
   "id": "face-p_eh000",
   "kind": "face",
   "asset": "menu/shopface/p_eh000.bin",
-  "title": "Riku (p_eh000)",
+  "title": "Riku",
+  "group": "Menu faces",
+  "who": "Riku",
   "width": 384,
   "height": 384,
   "pieces": [
@@ -1277,13 +3645,50 @@
     "w": 384,
     "h": 384
    }
+  ],
+  "slots": [
+   [
+    13,
+    18,
+    360,
+    359
+   ]
+  ]
+ },
+ {
+  "id": "face-p_al000",
+  "kind": "face",
+  "asset": "menu/shopface/p_al000.bin",
+  "title": "Aladdin",
+  "group": "Menu faces",
+  "who": "Aladdin",
+  "width": 384,
+  "height": 384,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  ],
+  "slots": [
+   [
+    25,
+    24,
+    351,
+    353
+   ]
   ]
  },
  {
   "id": "face-p_he000",
   "kind": "face",
   "asset": "menu/shopface/p_he000.bin",
-  "title": "Auron (p_he000)",
+  "title": "Auron",
+  "group": "Menu faces",
+  "who": "Auron",
   "width": 384,
   "height": 384,
   "pieces": [
@@ -1294,13 +3699,23 @@
     "w": 384,
     "h": 384
    }
+  ],
+  "slots": [
+   [
+    33,
+    0,
+    344,
+    377
+   ]
   ]
  },
  {
-  "id": "face-p_lk000",
+  "id": "face-p_bb000",
   "kind": "face",
-  "asset": "menu/shopface/p_lk000.bin",
-  "title": "Simba (p_lk000)",
+  "asset": "menu/shopface/p_bb000.bin",
+  "title": "Beast",
+  "group": "Menu faces",
+  "who": "Beast",
   "width": 384,
   "height": 384,
   "pieces": [
@@ -1311,13 +3726,23 @@
     "w": 384,
     "h": 384
    }
+  ],
+  "slots": [
+   [
+    20,
+    13,
+    336,
+    370
+   ]
   ]
  },
  {
-  "id": "face-p_mu000",
+  "id": "face-p_ca000",
   "kind": "face",
-  "asset": "menu/shopface/p_mu000.bin",
-  "title": "Ping (p_mu000)",
+  "asset": "menu/shopface/p_ca000.bin",
+  "title": "Jack Sparrow",
+  "group": "Menu faces",
+  "who": "Jack Sparrow",
   "width": 384,
   "height": 384,
   "pieces": [
@@ -1328,30 +3753,23 @@
     "w": 384,
     "h": 384
    }
-  ]
- },
- {
-  "id": "face-p_mu010",
-  "kind": "face",
-  "asset": "menu/shopface/p_mu010.bin",
-  "title": "Mulan (p_mu010)",
-  "width": 384,
-  "height": 384,
-  "pieces": [
-   {
-    "tex": 0,
-    "x": 0,
-    "y": 0,
-    "w": 384,
-    "h": 384
-   }
+  ],
+  "slots": [
+   [
+    29,
+    43,
+    308,
+    333
+   ]
   ]
  },
  {
   "id": "face-p_nm000",
   "kind": "face",
   "asset": "menu/shopface/p_nm000.bin",
-  "title": "Jack Skellington (p_nm000)",
+  "title": "Jack Skellington",
+  "group": "Menu faces",
+  "who": "Jack Skellington",
   "width": 384,
   "height": 384,
   "pieces": [
@@ -1362,13 +3780,23 @@
     "w": 384,
     "h": 384
    }
+  ],
+  "slots": [
+   [
+    9,
+    11,
+    365,
+    366
+   ]
   ]
  },
  {
   "id": "face-p_nm000_10",
   "kind": "face",
   "asset": "menu/shopface/p_nm000_10.bin",
-  "title": "Jack Skellington, Sandy Claws (p_nm000_10)",
+  "title": "Jack Skellington, Sandy Claws",
+  "group": "Menu faces",
+  "who": "Jack Skellington",
   "width": 384,
   "height": 384,
   "pieces": [
@@ -1379,13 +3807,104 @@
     "w": 384,
     "h": 384
    }
+  ],
+  "slots": [
+   [
+    3,
+    6,
+    378,
+    371
+   ]
+  ]
+ },
+ {
+  "id": "face-p_mu000",
+  "kind": "face",
+  "asset": "menu/shopface/p_mu000.bin",
+  "title": "Mulan",
+  "group": "Menu faces",
+  "who": "Mulan",
+  "width": 384,
+  "height": 384,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  ],
+  "slots": [
+   [
+    1,
+    34,
+    339,
+    343
+   ]
+  ]
+ },
+ {
+  "id": "face-p_mu010",
+  "kind": "face",
+  "asset": "menu/shopface/p_mu010.bin",
+  "title": "Ping",
+  "group": "Menu faces",
+  "who": "Ping",
+  "width": 384,
+  "height": 384,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  ],
+  "slots": [
+   [
+    51,
+    6,
+    288,
+    371
+   ]
+  ]
+ },
+ {
+  "id": "face-p_lk000",
+  "kind": "face",
+  "asset": "menu/shopface/p_lk000.bin",
+  "title": "Simba",
+  "group": "Menu faces",
+  "who": "Simba",
+  "width": 384,
+  "height": 384,
+  "pieces": [
+   {
+    "tex": 0,
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  ],
+  "slots": [
+   [
+    0,
+    0,
+    374,
+    377
+   ]
   ]
  },
  {
   "id": "face-p_tr000",
   "kind": "face",
   "asset": "menu/shopface/p_tr000.bin",
-  "title": "Tron (p_tr000)",
+  "title": "Tron",
+  "group": "Menu faces",
+  "who": "Tron",
   "width": 384,
   "height": 384,
   "pieces": [
@@ -1396,13 +3915,23 @@
     "w": 384,
     "h": 384
    }
+  ],
+  "slots": [
+   [
+    60,
+    41,
+    252,
+    336
+   ]
   ]
  },
  {
   "id": "face-p_ex330",
   "kind": "face",
   "asset": "menu/shopface/p_ex330.bin",
-  "title": "Peter Pan (p_ex330)",
+  "title": "Peter Pan",
+  "group": "Menu faces",
+  "who": "Peter Pan",
   "width": 256,
   "height": 256,
   "pieces": [
@@ -1413,6 +3942,14 @@
     "w": 256,
     "h": 256
    }
+  ],
+  "slots": [
+   [
+    4,
+    10,
+    229,
+    220
+   ]
   ]
  }
 ]

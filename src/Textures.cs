@@ -29,10 +29,13 @@ public class Pic
             return p;
         }
     }
+    public Pic Part(int[] s) { var o = new Pic(s[2], s[3]); for (int y = 0; y < o.H; y++) Buffer.BlockCopy(D, ((s[1] + y) * W + s[0]) * 4, o.D, y * o.W * 4, o.W * 4); return o; }
+    public bool SeeThrough { get { for (int i = 3; i < D.Length; i += 4) if (D[i] < 250) return true; return false; } }
+    PixelFormat Format => SeeThrough ? PixelFormat.Format32bppArgb : PixelFormat.Format32bppRgb;
     public Bitmap ToBitmap()
     {
-        var b = new Bitmap(W, H, PixelFormat.Format32bppRgb);
-        var bd = b.LockBits(new Rectangle(0, 0, W, H), ImageLockMode.WriteOnly, PixelFormat.Format32bppRgb);
+        var b = new Bitmap(W, H, Format);
+        var bd = b.LockBits(new Rectangle(0, 0, W, H), ImageLockMode.WriteOnly, b.PixelFormat);
         for (int y = 0; y < H; y++) Marshal.Copy(D, y * W * 4, bd.Scan0 + y * bd.Stride, W * 4);
         b.UnlockBits(bd);
         return b;
@@ -40,6 +43,7 @@ public class Pic
     public void SavePng(string path)
     {
         Directory.CreateDirectory(Path.GetDirectoryName(Path.GetFullPath(path)));
+        if (SeeThrough) { using var b32 = ToBitmap(); b32.Save(path, ImageFormat.Png); return; }
         using var b24 = new Bitmap(W, H, PixelFormat.Format24bppRgb);
         var bd = b24.LockBits(new Rectangle(0, 0, W, H), ImageLockMode.WriteOnly, PixelFormat.Format24bppRgb);
         var row = new byte[W * 3];
@@ -54,7 +58,7 @@ public class Pic
     public Bitmap Thumb(int max)
     {
         double k = Math.Min(1.0, (double)max / Math.Max(W, H));
-        var t = new Bitmap(Math.Max(1, (int)(W * k)), Math.Max(1, (int)(H * k)), PixelFormat.Format32bppRgb);
+        var t = new Bitmap(Math.Max(1, (int)(W * k)), Math.Max(1, (int)(H * k)), Format);
         using var b = ToBitmap(); using var g = Graphics.FromImage(t);
         g.InterpolationMode = System.Drawing.Drawing2D.InterpolationMode.HighQualityBicubic;
         g.PixelOffsetMode = System.Drawing.Drawing2D.PixelOffsetMode.HighQuality;
@@ -150,9 +154,14 @@ public class Dds
 
     /// A copy of this file with the full-size picture changed to `edited` (colour only). Smaller mip levels get the same change,
     /// shrunk, added on top of what was there, so everything away from the drawing stays exactly as it was.
-    public byte[] WithColours(Pic edited)
+    public byte[] WithColours(Pic edited, bool outlineToo = false)
     {
         var res = (byte[])Raw.Clone();
+        if (outlineToo)      // a face with its own see-through outline: these are plain 32-bit pictures without smaller copies
+        {
+            if (Dxt5 || Mips != 1) throw new Exception("This picture can't get a new outline.");
+            Buffer.BlockCopy(edited.D, 0, res, Offset(0), W * H * 4); return res;
+        }
         var d = new float[W * H * 3];
         var basePic = Decode();
         for (int i = 0; i < W * H; i++) for (int c = 0; c < 3; c++) d[i * 3 + c] = edited.D[i * 4 + c] - basePic.D[i * 4 + c];
@@ -308,14 +317,15 @@ public static class Stitcher
             for (int y = sy; y < p.H; y++)
             {
                 int a = (y * p.W + sx) * 4, b = ((p.Y + y) * l.Width + p.X + sx) * 4;
-                for (int x = sx; x < p.W; x++, a += 4, b += 4) { big.D[b] = t.D[a]; big.D[b + 1] = t.D[a + 1]; big.D[b + 2] = t.D[a + 2]; }
+                for (int x = sx; x < p.W; x++, a += 4, b += 4) { big.D[b] = t.D[a]; big.D[b + 1] = t.D[a + 1]; big.D[b + 2] = t.D[a + 2]; if (l.IsCutOut) big.D[b + 3] = t.D[a + 3]; }
             }
         }
         return big;
     }
 
     /// Checks the size and lays see-through drawings over the original. Throws a plain-words error if it can't work.
-    public static Pic Prepare(Station l, Pic original, Pic drawn, Action<string> log)
+    /// Faces: a drawing with see-through parts is the new face, outline included; onTop = it's a layer to lay over the original instead.
+    public static Pic Prepare(Station l, Pic original, Pic drawn, Action<string> log, bool onTop = false)
     {
         if (drawn.W != l.Width || drawn.H != l.Height)
         {
@@ -326,13 +336,45 @@ public static class Stitcher
             drawn = drawn.Resize(l.Width, l.Height);
         }
         var r = new Pic(l.Width, l.Height);
+        if (l.IsCutOut && !onTop && drawn.SeeThrough) { drawn.D.CopyTo(r.D, 0); Bleed(r); return r; }
         for (int i = 0; i < r.D.Length; i += 4)
         {
             int a = drawn.D[i + 3];
             for (int c = 0; c < 3; c++) r.D[i + c] = a == 255 ? drawn.D[i + c] : (byte)((drawn.D[i + c] * a + original.D[i + c] * (255 - a) + 127) / 255);
-            r.D[i + 3] = 255;
+            r.D[i + 3] = !l.IsCutOut ? (byte)255 : onTop ? Math.Max(original.D[i + 3], drawn.D[i + 3]) : original.D[i + 3];
         }
         return r;
+    }
+
+    /// How much of the original face the drawing covers, 0 to 1. Little = probably a layer to lay on top, not a new face.
+    public static double Covers(Pic original, Pic drawn)
+    {
+        if (drawn.W != original.W || drawn.H != original.H) drawn = drawn.Resize(original.W, original.H);
+        long all = 0, both = 0;
+        for (int i = 3; i < original.D.Length; i += 4) if (original.D[i] > 200) { all++; if (drawn.D[i] > 40) both++; }
+        return all == 0 ? 1 : (double)both / all;
+    }
+
+    /// Invisible pixels right beside the face take its colour (so its edge gets no white or dark line when the game scales it); the rest is white, like the game's own.
+    static void Bleed(Pic p)
+    {
+        int n = p.W * p.H; var has = new bool[n]; for (int i = 0; i < n; i++) has[i] = p.D[i * 4 + 3] > 0;
+        for (int pass = 0; pass < 6; pass++)
+        {
+            var add = new List<(int i, byte b, byte g, byte r)>();
+            for (int y = 0; y < p.H; y++) for (int x = 0; x < p.W; x++)
+                {
+                    int i = y * p.W + x; if (has[i]) continue; int c = 0, b = 0, g = 0, r = 0;
+                    for (int dy = -1; dy <= 1; dy++) for (int dx = -1; dx <= 1; dx++)
+                        {
+                            int xx = x + dx, yy = y + dy; if (xx < 0 || yy < 0 || xx >= p.W || yy >= p.H) continue;
+                            int j = yy * p.W + xx; if (!has[j]) continue; c++; b += p.D[j * 4]; g += p.D[j * 4 + 1]; r += p.D[j * 4 + 2];
+                        }
+                    if (c > 0) add.Add((i, (byte)(b / c), (byte)(g / c), (byte)(r / c)));
+                }
+            foreach (var (i, b, g, r) in add) { has[i] = true; p.D[i * 4] = b; p.D[i * 4 + 1] = g; p.D[i * 4 + 2] = r; }
+        }
+        for (int i = 0; i < n; i++) if (!has[i]) p.D[i * 4] = p.D[i * 4 + 1] = p.D[i * 4 + 2] = 255;
     }
 
     public static CutResult Cut(Station l, Pic original, Pic edited)
@@ -340,7 +382,8 @@ public static class Stitcher
         var res = new CutResult();
         var mask = new bool[l.Width * l.Height];
         for (int i = 0, k = 0; i < mask.Length; i++, k += 4)
-            if (Math.Abs(edited.D[k] - original.D[k]) > Tolerance || Math.Abs(edited.D[k + 1] - original.D[k + 1]) > Tolerance || Math.Abs(edited.D[k + 2] - original.D[k + 2]) > Tolerance)
+            if (l.IsCutOut && edited.D[k + 3] == 0 && original.D[k + 3] == 0) continue;      // see-through before and after: its colour is never seen
+            else if (l.IsCutOut && Math.Abs(edited.D[k + 3] - original.D[k + 3]) > Tolerance || Math.Abs(edited.D[k] - original.D[k]) > Tolerance || Math.Abs(edited.D[k + 1] - original.D[k + 1]) > Tolerance || Math.Abs(edited.D[k + 2] - original.D[k + 2]) > Tolerance)
             { mask[i] = true; res.ChangedPixels++; }
         if (res.ChangedPixels == 0) return res;
         foreach (var p in l.Pieces)
@@ -350,6 +393,11 @@ public static class Stitcher
             if (!any) continue;
             var dds = Dds.Load(l.OriginalPath(p));
             var t = dds.Decode();
+            if (l.IsCutOut)
+            {
+                for (int m = 0; m < mask.Length; m++) if (mask[m] || edited.D[m * 4 + 3] == 0) Buffer.BlockCopy(edited.D, m * 4, t.D, m * 4, 4);
+                res.Files[p.Tex] = dds.WithColours(t, true); continue;
+            }
             if (t.W == p.W && t.H == p.H)
             {
                 for (int y = 0; y < p.H; y++) for (int x = 0; x < p.W; x++)
